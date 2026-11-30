@@ -307,7 +307,7 @@ class OptometryExtractor:
 
 
 if __name__ == "__main__":
-    output = "Agents/data/metadata/90_Optometry_Inputs_metadata.json"
+    output = "Agents/data/metadata/100_Optometry_Inputs_metadata.json"
     Path(output).parent.mkdir(parents=True, exist_ok=True)
     extractor = OptometryExtractor()
     records = extractor.extract_folder("Agents/data/90_Optometry_Inputs_txt")

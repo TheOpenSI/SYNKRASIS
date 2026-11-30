@@ -93,7 +93,7 @@ class OTExtractor:
 
 
 if __name__ == "__main__":
-    output = "Agents/data/metadata/90_OT_Reference_Summaries_metadata.json"
+    output = "Agents/data/metadata/100_OT_Reference_Summaries_metadata.json"
     Path(output).parent.mkdir(parents=True, exist_ok=True)
     extractor = OTExtractor()
     records = extractor.extract_folder("Agents/data/90_OT_Reference_Summaries_txt")
