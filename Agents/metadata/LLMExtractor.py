@@ -27,8 +27,6 @@ class LLMExtractor:
         self.cases_with_warnings = set()
         self.filename_id = re.compile(r"^(?:Case_)?(\d+)_")
         self.text_id = re.compile(r"\A\s*Case\s+(\d+)\b")
-        self.json_block = re.compile(r"```json\s*(.*?)```", re.DOTALL)
-
 
 
     def run(self, models: list[OllamaClient], overwrite: bool = False) -> None:
@@ -93,13 +91,10 @@ class LLMExtractor:
         if not path.exists():
             self._fail("no saved response")
             raise FileNotFoundError(f"{self.source}: no saved response")
-        blocks = self.json_block.findall(path.read_text(encoding="utf-8"))
-        if not blocks:
-            self._fail("no json block in response")
-            raise ValueError(f"{self.source}: no json block in response")
+        text = path.read_text(encoding="utf-8")
         
         try:
-            label = json.loads(blocks[-1])["complexity"]
+            label = json.loads(text)["complexity"]
         except (json.JSONDecodeError, KeyError) as error:
             self._fail(f"bad json: {error}")
             raise
