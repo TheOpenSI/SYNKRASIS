@@ -91,7 +91,10 @@ class LLMExtractor:
         if not path.exists():
             self._fail("no saved response")
             raise FileNotFoundError(f"{self.source}: no saved response")
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8").strip()
+        
+        if "```json" in text:
+            text = text.split("```json")[-1].split("```")[0].strip()
         
         try:
             label = json.loads(text)["complexity"]
@@ -126,7 +129,7 @@ class LLMExtractor:
             label, count = Counter(answers).most_common(1)[0]
             if count == 1:
                 print_warning(f"{case_id}: three-way split {answers}, set to moderate")
-                label = "moderate"
+                label = "moderate -- forced"
             majority_votes[case_id] = label
         
         return majority_votes
@@ -197,13 +200,13 @@ if __name__ == "__main__":
         responses_folder="Agents/data/metadata/llm_responses_complexity",
         prompt_path="Agents/prompts/metadata.txt",
     )
-    extractor.run(
-        models=[
-            OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost", options=ollama_dict),
-            OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost", options=ollama_dict),
-            OllamaClient(model_name = "llama3.3:70b", container_name = "localhost", options=ollama_dict),
-        ],
-        overwrite=False,
-    )
+    # extractor.run(
+    #     models=[
+    #         OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost", options=ollama_dict),
+    #         OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost", options=ollama_dict),
+    #         OllamaClient(model_name = "llama3.3:70b", container_name = "localhost", options=ollama_dict),
+    #     ],
+    #     overwrite=False,
+    # )
 
     extractor.analyse("Agents/data/metadata/90_Optometry_llm_metadata_complexity.json")
