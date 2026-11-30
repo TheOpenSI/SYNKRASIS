@@ -130,7 +130,9 @@ class LLMExtractor:
             if count == 1:
                 print_warning(f"{case_id}: three-way split {answers}, set to moderate")
                 label = "moderate -- forced"
-            majority_votes[case_id] = label
+            majority_votes[case_id] = {
+                "complexity": label
+            }
         
         return majority_votes
 

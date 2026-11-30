@@ -9,8 +9,11 @@ class Consolidator:
 
     
     def _collect_all_files(self) -> list[Path]:
-        return self.metadata_folder.glob("*.json")
-    
+        all_paths = list(self.metadata_folder.glob("*.json"))
+        print(all_paths)
+        all_paths.remove(Path("Agents/data/metadata/90_Optometry_llm_metadata.json"))
+        return all_paths
+
 
     def consolidate(self) -> None:
         data_files = self._collect_all_files()
