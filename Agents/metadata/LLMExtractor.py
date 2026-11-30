@@ -6,6 +6,7 @@ sys.path.append(f"{os.path.dirname(os.path.abspath(__file__))}/../..")
 import json
 import re
 from pathlib import Path
+from collections import Counter, defaultdict
 
 from utils.output_message_format.output_colour import print_warning, print_info
 from services.LLM.Ollama.OllamaClient import OllamaClient
@@ -24,21 +25,6 @@ class LLMExtractor:
         self.system_prompt = Path(prompt_path).read_text(encoding="utf-8")
         self.source = ""
         self.cases_with_warnings = set()
-        self.questions = [
-            "contrast_abnormal",
-            "field_defect",
-            "motility_or_diplopia",
-            "colour_abnormal",
-            "pupil_abnormal",
-            "fall_confirmed",
-            "falls_recurrent",
-            "near_fall",
-            "lives_alone",
-            "refer_gp",
-            "refer_specialist",
-            "refer_ot",
-            "refer_other",
-        ]
         self.filename_id = re.compile(r"^(?:Case_)?(\d+)_")
         self.text_id = re.compile(r"\A\s*Case\s+(\d+)\b")
         self.json_block = re.compile(r"```json\s*(.*?)```", re.DOTALL)
@@ -46,6 +32,9 @@ class LLMExtractor:
 
 
     def run(self, models: list[OllamaClient], overwrite: bool = False) -> None:
+        """
+        Run the models on the reports and save their responses.
+        """
         reports = self._reports()
         for model in models:
             folder = self.responses_folder / model.model_name
@@ -57,100 +46,104 @@ class LLMExtractor:
                 if target.exists() and not overwrite:
                     continue
                 self.source = f"{model.model_name} {case_id}"
-                try:
-                    response = model.generate_response(self._read(path))
-                except Exception as error:
-                    self._fail(f"model call failed: {error}")
-                    continue
+                response = model.generate_response(self._read(path))
                 if not response:
                     self._fail("empty response")
-                    continue
+                    raise ValueError(f"{self.source}: empty response")
                 target.write_text(response, encoding="utf-8")
             saved = len(list(folder.glob("*.txt")))
             print_info(f"{model.model_name}: {saved} of {len(reports)} responses saved")
 
 
-    def analyse(self, output: str | Path) -> dict[str, dict[str, bool | None]]:
+    def analyse(self, output: str | Path) -> None:
         models = sorted(p.name for p in self.responses_folder.iterdir() if p.is_dir())
         if not models:
             raise ValueError(f"No model folders in {self.responses_folder}")
-        metadata, votes = {}, {}
-        for case_id in self._reports():
-            case_votes = {question: {} for question in self.questions}
-            for model in models:
-                answers = self._model_answers(model, case_id)
-                for question in self.questions:
-                    case_votes[question][model] = answers.get(question)
-            votes[case_id] = case_votes
-            metadata[case_id] = {
-                question: self._majority(list(case_votes[question].values()))
-                for question in self.questions
-            }
+        
+        llm_metadata = defaultdict(list)
+        for model in models:
+            llm_response_paths = list((self.responses_folder / model).glob("*.txt"))
+            for path in llm_response_paths:
+                case_id = path.stem
+                answer = self._process_llm_response(model, case_id)
+                complexity = answer["complexity"]
+                llm_metadata[case_id].append(complexity)
+
+        majority_analysis = self._majority(llm_metadata)
+
         output = Path(output)
         output.parent.mkdir(parents=True, exist_ok=True)
-        output.write_text(json.dumps(metadata, indent=2, ensure_ascii=False), encoding="utf-8")
-        votes_path = output.with_name(f"{output.stem}_votes.json")
-        votes_path.write_text(json.dumps(votes, indent=2, ensure_ascii=False), encoding="utf-8")
-        self._print_summary(metadata, votes, models, output)
-        return metadata
+        output.write_text(json.dumps(majority_analysis, indent=2), encoding="utf-8")
 
 
-    def _model_answers(self, model: str, case_id: str) -> dict[str, str]:
+    def _process_llm_response(self, model: str, case_id: str) -> dict[str, str]:
+        """
+        Retrieve the answers from a model's response for a specific case ID.
+        Extracts the last JSON block from the response file and validates the answers.
+
+        Args:
+            model (str): The name of the model.
+            case_id (str): The case ID.
+        
+        Returns:
+            dict: {"complexity": "simple" | "moderate" | "complex"}
+        """
         self.source = f"{model} {case_id}"
         path = self.responses_folder / model / f"{case_id}.txt"
         if not path.exists():
             self._fail("no saved response")
-            return {}
+            raise FileNotFoundError(f"{self.source}: no saved response")
         blocks = self.json_block.findall(path.read_text(encoding="utf-8"))
         if not blocks:
             self._fail("no json block in response")
-            return {}
+            raise ValueError(f"{self.source}: no json block in response")
+        
         try:
-            data = json.loads(blocks[-1])
-        except json.JSONDecodeError as error:
-            self._fail(f"invalid JSON: {error}")
-            return {}
-        if not isinstance(data, dict):
-            self._fail("json block is not an object")
-            return {}
-        for key in set(data) - set(self.questions):
-            self._fail(f"unexpected key '{key}'")
-        answers = {}
-        for question in self.questions:
-            answer = self._valid_answer(question, data.get(question))
-            if answer is not None:
-                answers[question] = answer
-        return answers
+            label = json.loads(blocks[-1])["complexity"]
+        except (json.JSONDecodeError, KeyError) as error:
+            self._fail(f"bad json: {error}")
+            raise
+
+        if label not in ("simple", "moderate", "complex"):
+            self._fail(f"invalid label: {label!r}")
+            raise ValueError(f"{self.source}: invalid label {label!r}")
+
+        return {"complexity": label}
 
 
-    def _valid_answer(self, question: str, value: object) -> str | None:
-        answer = str(value).strip().lower()
-        if answer not in ("yes", "no"):
-            return self._fail(f"{question}: answer is not yes or no: {value!r}")
-        return answer
-
-
-    def _majority(self, values: list[str | None]) -> bool | None:
-        valid = [value for value in values if value is not None]
-        if valid.count("yes") == valid.count("no"):
-            return None
-        return valid.count("yes") > valid.count("no")
-
-
-    def _print_summary(
-        self, metadata: dict, votes: dict, models: list[str], output: Path
-    ) -> None:
-        print_info(f"{len(metadata)} cases, {len(models)} models: {models}")
-        print_info(f"metadata written to {output}")
-        for question in self.questions:
-            split = sum(
-                1 for case_votes in votes.values()
-                if len({v for v in case_votes[question].values() if v is not None}) > 1
-            )
-            print_info(f"  {question}: {split} split votes")
+    def _majority(self, metadata: dict) -> dict:
+        """
+        Determine the majority vote for each case ID based on the answers from different models.
+        
+        Args:
+            metadata (dict): A dictionary where keys are case IDs and values are lists of 
+                answers from different models.
+        
+        Returns:
+            dict: A dictionary where keys are case IDs and values are the majority vote
+                for that case ID.
+        """
+        majority_votes = {}
+        for case_id, answers in metadata.items():
+            if len(answers) != 3:
+                self._fail(f"expected 3 answers for {case_id}, got {len(answers)}")
+                raise ValueError(f"{case_id}: expected 3 answers for {case_id}, got {len(answers)}")
+            label, count = Counter(answers).most_common(1)[0]
+            if count == 1:
+                print_warning(f"{case_id}: three-way split {answers}, set to moderate")
+                label = "moderate"
+            majority_votes[case_id] = label
+        
+        return majority_votes
 
 
     def _reports(self) -> dict[str, Path]:
+        """
+        Scan the reports folder for optometry report .txt files and extract case IDs.
+
+        Returns:
+            dict[str, Path]: A dictionary mapping case IDs to the corresponding report file paths.
+        """
         reports = {}
         for path in sorted(self.reports_folder.glob("*Optom*_Report.txt")):
             case_id = self._case_id(path, self._read(path))
@@ -183,6 +176,15 @@ class LLMExtractor:
 
 
     def _read(self, path: Path) -> str:
+        """
+        Read the content of a file.
+
+        Args:
+            path (Path): The path to the file.
+
+        Returns:
+            str: The content of the file.
+        """
         return path.read_text(encoding="utf-8-sig").replace(" ", " ")
 
 
@@ -192,18 +194,21 @@ class LLMExtractor:
 
 
 if __name__ == "__main__":
+    ollama_dict = {
+        "temperature": 0
+    }
     extractor = LLMExtractor(
         reports_folder="Agents/data/90_Optometry_Inputs_txt",
-        responses_folder="Agents/data/metadata/llm_responses",
+        responses_folder="Agents/data/metadata/llm_responses_complexity",
         prompt_path="Agents/prompts/metadata.txt",
     )
     extractor.run(
         models=[
-            OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost"),
-            OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost"),
-            OllamaClient(model_name = "llama3.3:70b", container_name = "localhost"),
+            OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost", options=ollama_dict),
+            OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost", options=ollama_dict),
+            OllamaClient(model_name = "llama3.3:70b", container_name = "localhost", options=ollama_dict),
         ],
         overwrite=False,
     )
 
-    extractor.analyse("Agents/data/metadata/90_Optometry_llm_metadata.json")
+    extractor.analyse("Agents/data/metadata/90_Optometry_llm_metadata_complexity.json")
