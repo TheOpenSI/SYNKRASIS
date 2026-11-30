@@ -145,7 +145,7 @@ class LLMExtractor:
             dict[str, Path]: A dictionary mapping case IDs to the corresponding report file paths.
         """
         reports = {}
-        for path in sorted(self.reports_folder.glob("*Optom*_Report.txt")):
+        for path in sorted(self.reports_folder.glob("*Optom*_Report*.txt")):
             case_id = self._case_id(path, self._read(path))
             if case_id is None:
                 continue
@@ -202,13 +202,13 @@ if __name__ == "__main__":
         responses_folder="Agents/data/metadata/llm_responses_complexity",
         prompt_path="Agents/prompts/metadata.txt",
     )
-    # extractor.run(
-    #     models=[
-    #         OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost", options=ollama_dict),
-    #         OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost", options=ollama_dict),
-    #         OllamaClient(model_name = "llama3.3:70b", container_name = "localhost", options=ollama_dict),
-    #     ],
-    #     overwrite=False,
-    # )
+    extractor.run(
+         models=[
+             OllamaClient(model_name = "qwen2.5:72b", container_name = "localhost", options=ollama_dict),
+             OllamaClient(model_name = "mixtral:8x22b", container_name = "localhost", options=ollama_dict),
+             OllamaClient(model_name = "llama3.3:70b", container_name = "localhost", options=ollama_dict),
+         ],
+         overwrite=False,
+    )
 
-    extractor.analyse("Agents/data/metadata/90_Optometry_llm_metadata_complexity.json")
+    extractor.analyse("Agents/data/metadata/100_Optometry_llm_metadata_complexity.json")
