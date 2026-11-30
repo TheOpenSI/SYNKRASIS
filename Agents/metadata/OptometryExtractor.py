@@ -7,7 +7,7 @@ import json
 import math
 import re
 from pathlib import Path
-from typing import Any
+from typing import Any, Tuple
 
 from utils.output_message_format.output_colour import print_warning
 
@@ -20,7 +20,10 @@ class OptometryExtractor:
         self.source = ""
         self.cases_with_warnings = set()
         self.null_tokens = {"none", "n/a", "na", "nil", "-"}
-        self.snellen_ou = re.compile(r"\bOU\b\s*(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)")
+        self.eye_segment = {
+            eye: re.compile(rf"\b{eye}\b([^|]*)") for eye in ("OD", "OS", "OU")
+        }
+        self.snellen_fraction = re.compile(r"(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)")
         self.not_testable = re.compile(
             r"not testable|unable|cannot|nil|absent|not assessed|not measured|not obtained", re.IGNORECASE
         )
@@ -55,6 +58,10 @@ class OptometryExtractor:
         best_logmar = self.logmar(best_va)
         habitual_logmar = self.logmar(habitual_va)
         stereo_testable = self.stereo_testable(text)
+        pelli_robson, pr_best_corrected = self._get_pelli_robson(text)
+        best_od = self.best_corrected_acuity_od(text)
+        best_os = self.best_corrected_acuity_os(text)
+
         return {
             "case_id": self.case_id(text),
             "age": self.age(text),
@@ -70,8 +77,68 @@ class OptometryExtractor:
             "habitual_logmar_ou": habitual_logmar,
             "correction_gap_logmar": self.correction_gap(habitual_logmar, best_logmar),
             "stereo_testable": stereo_testable,
+            "pelli_robson": pelli_robson,
+            "is_pr_best": pr_best_corrected,
             "stereo_arcsec": self.stereo_arcsec(text, stereo_testable),
+            "best_corrected_va_od": best_od,
+            "best_corrected_va_os": best_os,
+            "best_corrected_va_better_eye": self.better_eye_acuity(best_od, best_os),
+            "va_band": self.va_band(self.better_eye_acuity(best_od, best_os)),
+            "contrast_band": self.contrast_band(pelli_robson)
         }
+
+
+    def va_band(self, snellen: str | None) -> str | None:
+        if snellen is None:
+            return None
+        numerator, denominator = (float(part) for part in snellen.split("/"))
+        # Express on a 6 m scale so that, for example, 20/40 would also band correctly.
+        scaled = 6 * denominator / numerator
+        if scaled <= 12:
+            return "normal/mild"
+        if scaled <= 36:
+            return "moderate"
+        return "severe"
+
+
+    def contrast_band(self, value: float | None) -> str:
+        if value is None or math.isnan(value):
+            return "not measured"
+        if value >= 1.65:
+            return "normal"
+        if value >= 1.50:
+            return "mildly reduced"
+        if value >= 1.20:
+            return "reduced"
+        return "significantly reduced"
+
+
+    def _get_pelli_robson(self, text: str) -> Tuple[float, bool]:
+        _PR_VALUE = re.compile(r"(\d+\.\d+)\s*log\s*units", re.IGNORECASE)
+        _BEST_CORRECTED = re.compile(r"best[\s-]corrected", re.IGNORECASE)
+        _PELLI_ROBSON = re.compile(r"Pelli[-\s]*Robson", re.IGNORECASE)
+        
+        readings = []
+        for line in text.splitlines():
+            if not _PELLI_ROBSON.search(line):
+                continue
+            match = _PR_VALUE.search(line)
+            if match is None:
+                continue
+            # Only looking at the label (before the first colon) so that trailing
+            # commentary cannot trigger the best-corrected check.
+            label = line.split(":", 1)[0]
+            readings.append((float(match.group(1)), bool(_BEST_CORRECTED.search(label))))
+
+        if not readings:
+            return -1.0, False
+
+        # If a best-corrected reading exists, use it.
+        for value, is_best in readings:
+            if is_best:
+                return value, True
+
+        return readings[0]
 
 
     def case_id(self, text: str) -> str | None:
@@ -181,25 +248,50 @@ class OptometryExtractor:
         return self._line_value(text, r"Stereo[ \t]*\([^)]*\)", "Stereo (...)")
 
 
-    def _acuity(self, text: str, qualifier: str, required: bool = True) -> str | None:
+    def _acuity(self, 
+                text: str, 
+                qualifier: str, 
+                required: bool = True, 
+                eye: str = "OU") -> str | None:
         pattern = rf"Distance VA[ \t]*\({re.escape(qualifier)}[^)]*\)"
         description = f"Distance VA ({qualifier}...)"
         line = self._line_value(text, pattern, description, required)
         if line is None:
             return None
-        match = self.snellen_ou.search(line)
-        if match is None:
-            return self._fail(f"no binocular (OU) Snellen value in '{description}: {line}'")
-        return f"{match.group(1)}/{match.group(2)}"
+        segment = self.eye_segment[eye].search(line)
+        fractions = self.snellen_fraction.findall(segment.group(1)) if segment else []
+        if not fractions:
+            return self._fail(f"no {eye} Snellen value in '{description}: {line}'")
+        # Best reading = lowest denominator / numerator ratio.
+        numerator, denominator = min(fractions, key=lambda f: float(f[1]) / float(f[0]))
+        return f"{numerator}/{denominator}"
 
 
     def _value(self, text: str, label: str) -> str | None:
         return self._line_value(text, re.escape(label), label)
 
 
-    def _line_value(
-        self, text: str, label_pattern: str, description: str, required: bool = True
-    ) -> str | None:
+    def best_corrected_acuity_od(self, text: str) -> str | None:
+        return self._acuity(text, "best corrected", eye="OD")
+
+
+    def best_corrected_acuity_os(self, text: str) -> str | None:
+        return self._acuity(text, "best corrected", eye="OS")
+
+
+    def better_eye_acuity(self, od: str | None, os: str | None) -> str | None:
+        # Lower logMAR means better vision.
+        candidates = [va for va in (od, os) if va is not None]
+        if not candidates:
+            return None
+        return min(candidates, key=self.logmar)
+
+
+    def _line_value(self, 
+                    text: str, 
+                    label_pattern: str, 
+                    description: str, 
+                    required: bool = True) -> str | None:
         pattern = rf"^[ \t]*{label_pattern}[ \t]*:[ \t]*(\S.*?)[ \t]*$"
         matches = re.findall(pattern, text, re.IGNORECASE | re.MULTILINE)
         if not matches:
