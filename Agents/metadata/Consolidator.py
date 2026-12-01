@@ -9,9 +9,7 @@ class Consolidator:
 
     
     def _collect_all_files(self) -> list[Path]:
-        all_paths = list(self.metadata_folder.glob("*.json"))
-        print(all_paths)
-        all_paths.remove(Path("Agents/data/metadata/90_Optometry_llm_metadata.json"))
+        all_paths = list(self.metadata_folder.glob("100_*.json"))
         return all_paths
 
 
@@ -26,7 +24,7 @@ class Consolidator:
             for case_id, record in data.items():
                 consolidated_data[case_id].update(record)
         
-        with open("Agents/data/metadata/Consolidated_metadata.json", "w", encoding="utf-8") as f:
+        with open("Agents/data/metadata/full_consolidated_metadata.json", "w", encoding="utf-8") as f:
             json.dump(consolidated_data, f, indent=4)
         
 
