@@ -33,7 +33,7 @@ class OptometryExtractor:
 
     # def extract_folder(self, folder: str | Path) -> list[dict[str, Any]]:
     def extract_folder(self, folder: str | Path) -> dict[str, dict[str, Any]]:
-        files = sorted(Path(folder).glob("*Optom*_Report.txt"))
+        files = sorted(Path(folder).glob("*Optom*_Report*.txt"))
         if not files:
             raise ValueError(f"No optometry report .txt files in {folder}")
         
