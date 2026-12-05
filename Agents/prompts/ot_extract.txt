@@ -1,0 +1,34 @@
+You extract content from an occupational therapy (OT) summary written from an optometry report.
+
+Return ONLY one JSON object with exactly these keys. Each value is a list of short phrases (max 15 words each).
+
+{
+  "vision_issues": [],
+  "mobility_falls": [],
+  "adl_iadl": [],
+  "participation": [],
+  "environment": [],
+  "driving_transport": [],
+  "mobility_strategies": [],
+  "environmental_modifications": [],
+  "task_adaptations": [],
+  "education_support": [],
+  "referrals": [],
+  "assessment_priorities": []
+}
+
+Key meanings:
+- vision_issues: the key vision problems and what they cause.
+- mobility_falls, adl_iadl, participation, environment, driving_transport: functional impacts in that area.
+- mobility_strategies: mobility and scanning strategies or training.
+- environmental_modifications: home or environment changes, including lighting and contrast.
+- task_adaptations: changes to how daily tasks are done.
+- education_support: education, carer/support and alarm considerations.
+- referrals: any referral to another service or specialist (e.g. Orientation & Mobility, GP, low vision).
+- assessment_priorities: what the OT should assess or clarify.
+
+Rules:
+- Use only content stated in the summary. Do not add anything.
+- Write each phrase so it is general and reusable: no names, ages, case numbers or dates.
+- One idea per phrase.
+- Use an empty list if the summary has nothing for a key.
