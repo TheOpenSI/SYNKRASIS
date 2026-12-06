@@ -76,7 +76,7 @@ def build_llm(model_spec: str,
     else:
         llm = OllamaClient(
             model_name = model_name, 
-            options = {"num_ctx": num_ctx, "seed": 42}
+            options = {"num_ctx": num_ctx, "seed": 42, "temperature": 0.7}
         )
         
     llm.set_system_prompt(system_prompt)
