@@ -14,13 +14,14 @@
 #        <model>/summary.csv                  one row, the model's stats
 # Usage:
 #    - BenchmarkRunner(models, judges, prompt_version="0_3").run() -> pd.DataFrame
+#    - with graph_path, each case gets the knowledge-graph context (Agents/graph/context_builder.py)
 # ====================================================================================
 
 import os, sys
 
 sys.path.append(f"{os.path.dirname(os.path.abspath(__file__))}/../..")
 
-import json, time
+import json, re, time
 from datetime import datetime
 from typing import Dict, List
 
@@ -29,6 +30,8 @@ import pandas as pd
 from Agents.benchmark.data_loader import AGENTS_DIR, list_case_ids, load_case, load_prompt
 from Agents.benchmark.judge import Judge, aggregate_verdicts, SCORE_KEYS
 from Agents.benchmark.llm_factory import build_llm, safe_name
+from Agents.graph.graph_builder import METADATA_PATH
+from Agents.graph.context_builder import build_context
 from utils.output_message_format.output_colour import print_info, print_success
 
 
@@ -51,7 +54,8 @@ class BenchmarkRunner:
                  judge_prompt_version: str = "judge_0_2",
                  case_ids: List[str] = None,
                  run_name: str = None,
-                 num_ctx: int = 16384):
+                 num_ctx: int = 16384,
+                 graph_path: str = None):
         """
         Args:
             models (List[str]): candidate models as "backend:model", e.g. "ollama:llama3.1:8b"
@@ -61,6 +65,7 @@ class BenchmarkRunner:
             case_ids (List[str], optional): subset of cases, defaults to all
             run_name (str, optional): results folder name, defaults to "prompt03" for prompt 0_3
             num_ctx (int): Ollama context window, the prompt alone is ~7k tokens
+            graph_path (str, optional): knowledge graph json, if given each case gets its graph context
         """
         if not judges:
             raise ValueError("At least 1 judge is needed")
@@ -73,6 +78,9 @@ class BenchmarkRunner:
         self.prompt = load_prompt(prompt_version)
         self.judge_prompt = load_prompt(judge_prompt_version)
         self.run_dir = os.path.join(AGENTS_DIR, "results", run_name or f"prompt{prompt_version.replace('_', '')}")
+        self.graph_path = graph_path
+        self.graph = read_json(graph_path) if graph_path else None
+        self.metadata = read_json(METADATA_PATH) if graph_path else None
 
 
     def _model_dir(self, model: str) -> str:
@@ -94,6 +102,7 @@ class BenchmarkRunner:
             "ollama_options": {"num_ctx": self.num_ctx, "seed": 42},
             "openai_settings": "temperature=1 (model default), seed=42",
             "generations_per_case": 1,
+            "graph_path": self.graph_path,
         })
 
 
@@ -109,12 +118,19 @@ class BenchmarkRunner:
                 generations[case["case_id"]] = read_json(path)
                 continue
 
+            context = None
+            if self.graph:
+                context = build_context(f"Case_{case['case_id']}", self.graph, self.metadata)
+
             llm = llm or build_llm(model, self.prompt, self.num_ctx)
             print_info(f"Generating case {case['case_id']} with {model}")
             start = time.time()
-            summary = (llm.generate_response(case["input"]) or "").strip()
+            summary = (llm.generate_response(case["input"], context=[context] if context else None) or "").strip()
             record = {"model": model, "case_id": case["case_id"], "summary": summary,
                       "latency_s": round(time.time() - start, 2)}
+            if context:
+                record["reference_cases"] = re.findall(r"Reference case \d+ \((Case_\d+)\)", context)
+                record["context"] = context
             write_json(path, record)
             with open(path.replace(".json", ".txt"), "w", encoding="utf-8") as file:
                 file.write(summary)

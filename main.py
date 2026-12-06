@@ -1,5 +1,6 @@
 import os
 import sys
+import csv
 
 sys.path.append(os.path.abspath(os.path.dirname(__file__)))
 
@@ -19,7 +20,19 @@ MODELS = [
 JUDGES = ["ollama:qwen2.5:72b", "ollama:llama3.3:70b", "ollama:mixtral:8x22b"]
 
 # Generation prompt, results go to Agents/results/prompt03 for "0_3"
-PROMPT_VERSION = "0_3"
+PROMPT_VERSION = "0_3_graph"
+
+# Knowledge graph built from the 70 development cases (Agents/graph/run_graph.py), None = no context
+GRAPH_PATH = "Agents/data/graph/graph_qwen2.5_72b.json"
+RUN_NAME = "heldout_prompt03graph"
+
+
+def held_out_ids():
+    """
+    The 30 held-out case ids from the split, e.g. "015"
+    """
+    with open("Agents/data/metadata/train_test_split.csv") as file:
+        return [row["case_id"].split("_")[1] for row in csv.DictReader(file) if row["split"] == "test"]
 
 
 def main():
@@ -27,7 +40,9 @@ def main():
     runner = BenchmarkRunner(models=MODELS,
                              judges=JUDGES,
                              prompt_version=PROMPT_VERSION,
-                             case_ids=None)  # None = all 10 development cases
+                             case_ids=held_out_ids(),
+                             run_name=RUN_NAME,
+                             graph_path=GRAPH_PATH)
     summary = runner.run()
     print(summary.to_string(index=False))
 

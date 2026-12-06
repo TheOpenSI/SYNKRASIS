@@ -16,8 +16,9 @@ import re
 from typing import Dict, List
 
 AGENTS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-INPUT_DIR = os.path.join(AGENTS_DIR, "data", "01_Optometry_Inputs")
-REFERENCE_DIR = os.path.join(AGENTS_DIR, "data", "02_OT_Reference_Summaries")
+# All 100 cases, files are named e.g. 032_Optom_Report_ref.txt / 001_OT_Summary_for_Review_v0.3_SI.txt
+INPUT_DIR = os.path.join(AGENTS_DIR, "data", "90_Optometry_Inputs_txt")
+REFERENCE_DIR = os.path.join(AGENTS_DIR, "data", "90_OT_Reference_Summaries_txt")
 PROMPT_DIR = os.path.join(AGENTS_DIR, "prompts")
 
 
@@ -33,8 +34,8 @@ def list_case_ids() -> List[str]:
     """
     Case ids (e.g. "032") that have both an optometry input and an OT reference summary.
     """
-    input_ids = {re.match(r"Case_(\d+)_", f).group(1) for f in os.listdir(INPUT_DIR)}
-    reference_ids = {re.match(r"Case_(\d+)_", f).group(1) for f in os.listdir(REFERENCE_DIR)}
+    input_ids = {re.match(r"(\d+)_", f).group(1) for f in os.listdir(INPUT_DIR)}
+    reference_ids = {re.match(r"(\d+)_", f).group(1) for f in os.listdir(REFERENCE_DIR)}
     return sorted(input_ids & reference_ids)
 
 
@@ -44,9 +45,19 @@ def load_case(case_id: str) -> Dict[str, str]:
     """
     return {
         "case_id": case_id,
-        "input": load_text(os.path.join(INPUT_DIR, f"Case_{case_id}_Optometry_Report.txt")),
-        "reference": load_text(os.path.join(REFERENCE_DIR, f"Case_{case_id}_OT_Reference_Summary.txt")),
+        "input": load_text(_one_file(INPUT_DIR, case_id)),
+        "reference": load_text(_one_file(REFERENCE_DIR, case_id)),
     }
+
+
+def _one_file(folder: str, case_id: str) -> str:
+    """
+    The single file in folder whose name starts with "<case_id>_", raises if not exactly one.
+    """
+    matches = [f for f in os.listdir(folder) if f.startswith(f"{case_id}_")]
+    if len(matches) != 1:
+        raise FileNotFoundError(f"Case {case_id}: expected 1 file in {folder}, found {matches}")
+    return os.path.join(folder, matches[0])
 
 
 def load_prompt(version: str) -> str:
