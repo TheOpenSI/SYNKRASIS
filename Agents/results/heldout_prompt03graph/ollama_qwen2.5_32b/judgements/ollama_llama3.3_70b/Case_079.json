@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inconsistencies. For example, the CANDIDATE does not explicitly mention the patient's history of repeated near-collisions with furniture and reduced confidence during transfers, although it does mention \"repeated near-collisions with furniture and reduced transfer confidence\" in the Functional Impact section. Additionally, the CANDIDATE mentions a \"moderate\" falls risk level, whereas the REFERENCE indicates a \"high\" falls risk level. The CANDIDATE also invents some minor content, such as the suggestion to \"trial simple, consistent scanning prompts during tasks to improve awareness of furniture and objects,\" which is not supported by the SOURCE report.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and falls risk. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE mentions the need for a low-vision service referral but does not explicitly mention the planned low-vision service for low-vision aids, task-lighting advice, and eccentric-viewing support.\n   - The CANDIDATE does not mention the need to assess other high-frequency locations where central object identification and low contrast affect reaching or mobility.\n   - The CANDIDATE does not explicitly mention the need to assess social participation, communication, and control over household decisions.\n   - The CANDIDATE does not mention the need to assess high-risk kitchen tasks before deciding on equipment, adaptation, training, or assistance.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, and management plan, including the need for a low-vision service referral and retinal follow-up.\n   - The CANDIDATE correctly mentions the two falls in the last six months and the involvement of dim kitchen light.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content that is not supported by the SOURCE or REFERENCE.\n\nDespite these minor gaps, the CANDIDATE is mostly comprehensive and consistent with the REFERENCE and SOURCE. It could be used by an OT with minor edits to address the gaps.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

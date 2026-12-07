@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and OT considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE mentions \"right-sided field loss\" in the ADLs/IADLs section, which is not accurate as the field loss is bitemporal.\n   - The CANDIDATE does not explicitly mention the need to assess specific work tasks like document layout, monitor configuration, and visual search as detailed in the REFERENCE.\n   - The CANDIDATE does not mention the need to avoid scripted scanning routines unless individually taught and validated by the relevant clinician.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states that the patient has a \"right-sided field loss\" in the ADLs/IADLs section, which is incorrect. It should be bitemporal field loss.\n   - The CANDIDATE accurately reflects the patient's age, diagnosis, history, findings, driving status, and management plan as per the SOURCE.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\nDespite these minor issues, the CANDIDATE is comprehensive and could be used by an OT with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

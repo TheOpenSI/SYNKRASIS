@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the fluctuating nature of symptoms (worsening with stress and long workdays) and the need to assess function during both better and poorer visual periods.\n   - It does not explicitly mention the need to assess screen-based work during symptomatic and less symptomatic periods.\n   - It does not mention the need to explore whether visually demanding travel or driving occurs after long workdays.\n   - The CANDIDATE does not mention the need to communicate work-critical visual limitations to the GP and retinal team.\n   - It does not mention the need to explore alternative transport or campus travel arrangements if symptom fluctuation periodically makes driving or independent travel unreliable.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, and visual findings.\n   - It correctly mentions the advice to avoid visually distracting tasks near kerbs and the need for Amsler grid monitoring.\n   - However, it does not mention the need to clarify corticosteroid exposure.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\nGiven these points, the CANDIDATE could be used by an OT with some minor edits to address the gaps mentioned.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

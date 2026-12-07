@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including the key vision issues, functional impacts, and environmental considerations. However, there are a few gaps and minor issues:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the planned trial of a temporary Fresnel prism on single-vision distance spectacles.\n   - The CANDIDATE does not explicitly state that the patient's near alignment is comparatively stable.\n   - The CANDIDATE does not mention the planned referral to an ophthalmology/orthoptic strabismus service.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE report, but it does not mention the specific visual acuity findings (e.g., OD 6/12, OS 6/12, OU 6/12 @6 m with progressives).\n   - The CANDIDATE correctly notes the patient's cervical spondylosis and hypertension, but it does not specify the control status of hypertension.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content that is not supported by the SOURCE or REFERENCE.\n\nOverall, the CANDIDATE is a strong summary that could be used by an OT with minor edits to include the missing points.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

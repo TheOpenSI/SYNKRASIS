@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the fluctuating nature of symptoms (worsening with stress and long workdays) and the need to assess function during both better and poorer visual periods.\n   - It does not explicitly mention the need to assess screen-based work during symptomatic and less symptomatic periods.\n   - The CANDIDATE does not mention the need to explore the impact of symptom-related fatigue or reduced confidence on productivity or route choices.\n   - It does not mention the need to avoid assuming that maximum brightness will improve function.\n   - The CANDIDATE does not mention the need to communicate any work-critical visual limitations or repeated mobility incidents to the GP and retinal team.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE, but it does not mention the need to clarify corticosteroid exposure, which is an important point in the SOURCE.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content. All the information provided is supported by the SOURCE and REFERENCE.\n\nDespite these gaps, the CANDIDATE provides a comprehensive and clinically relevant summary that could be used by an OT with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

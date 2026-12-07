@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention the need to assess the kitchen and bathroom for illumination, glare, shadowing, object-background contrast, and visual clutter.\n   - The CANDIDATE does not specifically address the need to assess high-risk kitchen tasks and determine whether equipment, adaptation, training, or assistance is required.\n   - The CANDIDATE does not mention the need to review financial-task participation and identify accessible methods that maintain choice and oversight.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states that the patient has moderate central vision loss, but the REFERENCE and SOURCE indicate severe central vision loss.\n   - The CANDIDATE accurately reflects the patient's history, medications, and management plan, including the cessation of driving.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content that is not supported by the SOURCE or REFERENCE. The mention of \"bedroom-to-bathroom route\" is a reasonable inference given the focus on fall locations.\n\nDespite these minor gaps, the CANDIDATE provides a comprehensive and clinically accurate summary that can be used by an OT with only minor edits needed.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

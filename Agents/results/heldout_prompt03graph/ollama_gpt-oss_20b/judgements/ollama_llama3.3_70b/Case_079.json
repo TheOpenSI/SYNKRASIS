@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content present in the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. The CANDIDATE also accurately reflects the patient's context, diagnosis, and visual function findings as reported in the SOURCE. There are no major inconsistencies between the CANDIDATE and the SOURCE or REFERENCE. However, some minor details, such as the specific values for contrast sensitivity and visual acuity, are not exactly matched but are not critical for the overall understanding of the case. The CANDIDATE does introduce some minor, cautiously worded suggestions (e.g., use of tactile markers, personal alarm systems) that are not explicitly mentioned in the SOURCE or REFERENCE but are reasonable inferences based on the patient's condition and needs.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

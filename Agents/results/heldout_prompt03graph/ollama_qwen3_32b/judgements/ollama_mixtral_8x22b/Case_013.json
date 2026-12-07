@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE text covers most of the clinically and functionally important content present in the REFERENCE, including the patient's primary diagnosis, key vision issues, task-level functional impacts, environmental considerations, O&M / referral / support considerations, and falls risk. The CANDIDATE text is factually consistent with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, findings, and management plan. There are no hallucinations or invented content in the CANDIDATE text. The CANDIDATE could be used by an OT as a replacement for the REFERENCE, with only minor edits needed for alignment.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

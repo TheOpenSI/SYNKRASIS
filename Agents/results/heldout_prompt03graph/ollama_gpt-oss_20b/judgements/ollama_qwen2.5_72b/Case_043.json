@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary is comprehensive and aligns well with the REFERENCE and SOURCE. It covers most of the important content, including key vision issues, functional impacts, and specific OT considerations. However, there are a few minor gaps and some slight inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE covers most of the important content, including the right homonymous hemianopia, preserved central acuity, and functional impacts on mobility, ADLs, and participation.\n   - It mentions the need for O&M assessment, which is consistent with the REFERENCE.\n   - However, it does not explicitly mention the need to assess performance changes with fatigue, dual-task demands, walking speed, or conversation, which are important for a comprehensive OT evaluation.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE report.\n   - It correctly states the age, diagnosis, history, and management plan.\n   - It mentions the mild near exophoria, which is consistent with the cover test findings in the SOURCE.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content.\n   - It correctly states the visual acuity and contrast sensitivity findings.\n   - It does not introduce any new facts or findings that are not supported by the SOURCE.\n\n4. **Alignment**:\n   - The CANDIDATE is well-aligned with the REFERENCE and SOURCE, but it could benefit from minor edits to include the assessment of performance changes with fatigue and dual-task demands.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

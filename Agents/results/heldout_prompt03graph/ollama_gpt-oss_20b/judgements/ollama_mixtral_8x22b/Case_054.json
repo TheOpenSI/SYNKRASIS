@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, environmental considerations, and O&M referral considerations as mentioned in the REFERENCE. It also maintains factual consistency with the SOURCE report and does not invent any significant content. However, there are some minor discrepancies in the coverage of task-level functional impacts, environmental considerations, and falls risk. The CANDIDATE could be used by an OT as a replacement for the REFERENCE, but may require minor edits to align with the REFERENCE's content.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

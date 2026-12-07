@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and aligns with the SOURCE. However, it does not mention the impact of the patient's symptoms on his desk work, screen use, or productivity, and it does not consider the fluctuating nature of his symptoms. The CANDIDATE also mentions binocular functional limitations, which are not specifically noted in the SOURCE, but this is a reasonable functional inference based on the stereo and cover test findings. The CANDIDATE does not invent any major or misleading content.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

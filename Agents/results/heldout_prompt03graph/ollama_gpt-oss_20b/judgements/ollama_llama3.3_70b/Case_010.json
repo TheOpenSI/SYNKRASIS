@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details are rephrased or reorganized, and a few points are slightly expanded upon. The CANDIDATE accurately reflects the patient's condition, including the severe bilateral blur, contrast loss, and glare disability, as well as the recent fall and driving cessation. The summary also appropriately emphasizes the need for environmental modifications, mobility strategies, and task adaptations to mitigate falls risk and support the patient's independence.\n\nOne minor inconsistency is the CANDIDATE's mention of \"current inhaler therapy\" without specifying the type of inhaler, whereas the SOURCE report mentions \"Symbicort\" and \"corticosteroid-containing\" inhalers. However, this does not significantly impact the overall understanding of the case.\n\nThe CANDIDATE does not invent any significant content, but rather provides cautious and reasonable inferences based on the SOURCE report. For example, the suggestion to use \"tactile or high-contrast markers on steps and thresholds\" is a logical recommendation given the patient's visual impairments.\n\nOverall, the CANDIDATE summary is comprehensive, accurate, and clinically relevant, making it suitable for use by an OT as a replacement for the REFERENCE summary with minor edits.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some gaps and invented content. For example, the CANDIDATE mentions \"central clarity vs. mobility impact\" which is not present in the REFERENCE or SOURCE, and introduces specific strategies like \"pause before turning, scan to the left wall or doorframe\" without basis in the SOURCE. The CANDIDATE also incorrectly classifies the falls risk level as \"moderate\" whereas the REFERENCE and SOURCE indicate a \"high\" risk. Additionally, some details like the patient's history of atrial fibrillation and hypertension, while present in the SOURCE, are not crucial for the OT considerations and could be seen as peripheral to the main vision-related issues.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

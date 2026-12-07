@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and OT considerations. However, there are a few gaps and some minor invented content:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention the patient's history of forgetting that she can't see clearly without her glasses.\n   - The CANDIDATE does not explicitly discuss the need to check if the patient can distinguish distance spectacles from over-the-counter readers.\n   - The CANDIDATE does not mention the need to confirm that auditory strategies are usable due to hearing impairment.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE and REFERENCE. There are no significant contradictions.\n\n3. **Hallucination**:\n   - The CANDIDATE invents a few minor details that are not in the SOURCE or REFERENCE, such as:\n     - Mentioning medication management for distance tasks (e.g., identifying pharmacy labels).\n     - Discussing household routines for reliance on distance vision (e.g., locating items, monitoring cooking).\n     - Introducing a \"finish reading → put on glasses → locate path/step edge → walk\" routine.\n   - These are minor and do not significantly alter the clinical or functional understanding of the case.\n\nGiven these points, the CANDIDATE could be used by an OT with some minor edits to ensure all important content is covered.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 3, \"aligned\": \"no\"}\n```"
+}

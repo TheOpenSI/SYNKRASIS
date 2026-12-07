@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inventions. For example, the CANDIDATE mentions \"mildly reduced stereopsis\" which is not present in the SOURCE or REFERENCE. Additionally, the CANDIDATE suggests \"larger print or enhanced contrast\" for label reading, which is not mentioned in the REFERENCE. Despite these minor issues, the CANDIDATE generally aligns with the REFERENCE and SOURCE, and could be used by an OT as a replacement with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

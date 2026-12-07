@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and is consistent with the SOURCE report. However, there are a few gaps and minor discrepancies:\n\n1. **Coverage:**\n   - The CANDIDATE does not mention the specific functional impact on near tasks, which are noted as single in the REFERENCE.\n   - The CANDIDATE does not explicitly state the need to assess whether the patient's shopping avoidance is a temporary safety strategy, a loss of confidence, or a lack of an accessible alternative.\n   - The CANDIDATE does not mention the need to explore whether visual pauses or task timing are useful when diplopia fluctuates.\n\n2. **Factual Consistency:**\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, findings, driving status, and management plans.\n   - The CANDIDATE accurately reflects the impact of diplopia and cervical spondylosis on her activities.\n\n3. **Hallucination:**\n   - The CANDIDATE does not invent any facts, findings, circumstances, or recommendations that are not supported by the SOURCE or REFERENCE.\n   - The CANDIDATE's statement about the need to assess the impact of the diplopia on her confidence and safety during community mobility is a reasonable, cautiously worded functional inference.\n\nOverall, the CANDIDATE is a strong summary that could be used by an OT with minor edits to address the gaps mentioned.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

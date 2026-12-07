@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and invented content. For example, the CANDIDATE mentions \"establishing a spectacle routine\" and \"exploring the use of electronic enlargement or accessible transport applications,\" which are not present in the REFERENCE. Additionally, the CANDIDATE classifies the falls risk level as \"Moderate,\" whereas the REFERENCE classifies it as \"High.\" The CANDIDATE also invents some minor details, such as the patient's ability to carry and use a phone for summoning assistance.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

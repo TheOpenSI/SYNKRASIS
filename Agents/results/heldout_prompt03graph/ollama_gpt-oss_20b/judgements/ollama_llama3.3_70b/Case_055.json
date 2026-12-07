@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and nuances from the REFERENCE are not fully captured or are slightly rephrased in the CANDIDATE. For instance, the CANDIDATE mentions \"10 ° of strabismus at distance\" which is not directly stated in the SOURCE but can be inferred from the binocular alignment findings. The CANDIDATE also emphasizes certain aspects like the potential impact of progressive multifocal lenses on lower-field distortion during stair negotiation, which, while relevant, does not fully align with the emphasis in the REFERENCE on the principal functional concerns related to mobility and distance tasks. There is no major invented content, but some minor elaborations or interpretations (e.g., specifying \"verbal or tactile cues\" for handrail use) that are reasonable and not contradictory to the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

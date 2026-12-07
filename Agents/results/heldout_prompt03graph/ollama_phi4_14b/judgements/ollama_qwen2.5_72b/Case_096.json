@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including the key vision issues, functional impacts, and OT considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention the need to assess symptom frequency and recovery during specific tasks (e.g., outdoor walking, kerb approach, road-crossing).\n   - The CANDIDATE lacks detailed recommendations for task analysis and specific strategies for meal preparation, such as using stable work surfaces and minimizing carrying distance.\n   - The CANDIDATE does not mention the need to assess whether voice control or accessible phone functions can help maintain communication during visual obstruction.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly reports the patient's age, diagnosis, history, and management plan.\n   - The CANDIDATE accurately notes that the patient has stopped driving due to unpredictable eyelid closures.\n   - The CANDIDATE is consistent with the SOURCE report in terms of visual acuity, contrast sensitivity, and other clinical findings.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n   - The CANDIDATE's recommendations are reasonable and aligned with the clinical findings.\n\n4. **Alignment**:\n   - The CANDIDATE is generally aligned with the REFERENCE and could be used by an OT with minor edits to add the missing details.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

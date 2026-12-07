@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and environmental considerations well. However, it lacks specific details on the visual function findings (e.g., VA, contrast sensitivity) and the management plan (e.g., referral to OT, trial of Fresnel prism). It also does not mention the need for specialist mobility training or the importance of assessing symptom occurrence during specific tasks in a shopping environment.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it does not mention the patient's cervical spondylosis limiting neck extension, which is an important functional consideration. It also does not specify that the diplopia is greatest in upgaze and intermittently affects primary gaze.\n- **Hallucination**: The CANDIDATE does not invent any content. All the information provided is supported by the SOURCE or is a reasonable functional inference.\n\nOverall, the CANDIDATE is a good summary but would benefit from minor edits to include the missing details.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

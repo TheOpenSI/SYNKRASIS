@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inconsistencies. For example, the CANDIDATE does not explicitly mention the patient's difficulty with furniture placement and clutter, and the falls risk level is classified as \"moderate\" instead of \"high\" as in the REFERENCE. Additionally, the CANDIDATE invents some minor content, such as the suggestion of using tactile markers or auditory prompts, which is not present in the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

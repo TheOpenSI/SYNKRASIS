@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, it does not explicitly mention falls risk. The CANDIDATE is factually consistent with the SOURCE report and does not invent anything, but it does not cover the driving status of the patient. It also does not mention the patient's return to part-time desk work with some task modification. The CANDIDATE could be used by an OT as a replacement for the REFERENCE, but it would require minor edits to include the missing information and to improve the coverage of the functional impact of the patient's condition.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including the key vision issues, functional impacts, and OT considerations. However, there are a few gaps and minor issues:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention the need to assess performance changes with fatigue, dual-task demands, walking speed, conversation, or carrying objects.\n   - The CANDIDATE does not explicitly mention the need to assess functional reading tasks such as correspondence, medication information, forms, and digital text.\n   - The CANDIDATE does not mention the need to assess visual search during medication, kitchen, and personal-care tasks.\n   - The CANDIDATE does not mention the need to review frequently used routes for right-sided projections, poorly visible doorway edges, and clutter.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is consistent with the SOURCE and REFERENCE in terms of age, diagnosis, history, findings, driving status, and management plans.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\nOverall, the CANDIDATE is a strong summary that could be used by an OT with minor edits to address the gaps mentioned.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

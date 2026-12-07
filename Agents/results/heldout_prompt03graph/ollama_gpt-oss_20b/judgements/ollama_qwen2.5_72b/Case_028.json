@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary is comprehensive and covers most of the important content from the REFERENCE and SOURCE. It accurately captures the patient's context, key vision issues, functional impacts, and vision-informed OT considerations. However, there are a few minor gaps and an inconsistency in the falls risk level.\n\n### Reasoning:\n- **Coverage**: The CANDIDATE covers most of the important content, including the patient's context, key vision issues, functional impacts, and OT considerations. It mentions the need for environmental modifications, task adaptations, and mobility strategies. However, it does not explicitly mention the need to assess depth-dependent tasks only where relevant, as noted in the REFERENCE.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE and REFERENCE. However, it incorrectly categorizes the falls risk level as \"High\" instead of \"Moderate,\" which is a material inconsistency.\n- **Hallucination**: The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE. It provides a cautious and reasonable functional inference, such as the need for consistent eyewear use and environmental modifications.\n\n### JSON Output:\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

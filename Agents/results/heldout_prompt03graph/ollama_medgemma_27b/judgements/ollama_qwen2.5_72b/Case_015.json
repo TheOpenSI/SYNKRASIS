@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including the patient's context, key vision issues, functional impacts, and vision-informed OT considerations. However, there are a few gaps and some minor invented content:\n\n1. **Gaps**:\n   - The CANDIDATE does not mention the patient's independence with shopping and household tasks, which is noted in the REFERENCE.\n   - The CANDIDATE does not explicitly mention the need to assess pouring and other precision-reaching tasks under usual conditions, as suggested in the REFERENCE.\n\n2. **Invented Content**:\n   - The CANDIDATE mentions that the patient is avoiding some activities (e.g., multilevel car parks) due to vision-related safety concerns, which is not supported by the SOURCE or REFERENCE.\n   - The CANDIDATE suggests that the patient should be educated about managing fatigue, which is not mentioned in the SOURCE or REFERENCE.\n\n3. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE, but it includes the invented content mentioned above.\n\nDespite these issues, the CANDIDATE is comprehensive and could be used by an OT with minor edits to address the gaps and remove the invented content.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}\n```"
+}

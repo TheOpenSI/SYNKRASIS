@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"non-testable stereoacuity\" as a key vision issue, which is not explicitly stated in the SOURCE or REFERENCE. Additionally, the CANDIDATE suggests \"review and enhance lighting and contrast at home and in frequently visited environments\" as an environmental modification, which is not mentioned in the REFERENCE. The CANDIDATE also incorrectly classifies the falls risk level as \"Moderate\" instead of \"High\" as stated in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

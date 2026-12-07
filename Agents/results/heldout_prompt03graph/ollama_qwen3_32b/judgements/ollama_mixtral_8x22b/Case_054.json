@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning:\nThe CANDIDATE covers most of the important content in the REFERENCE, but there are some gaps in the \"Functional Impact\" and \"Vision-Informed OT Considerations\" sections. The CANDIDATE does not mention the impact on participation and confidence, which is a key aspect of the REFERENCE. Additionally, the CANDIDATE does not discuss the role of fatigue in desk work, which is a significant factor in the REFERENCE. The CANDIDATE also does not mention the need for individually tailored scanning and community mobility strategies, which is a crucial point in the REFERENCE. However, the CANDIDATE is factually consistent with the SOURCE and does not invent any content.\n\nOutput:\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

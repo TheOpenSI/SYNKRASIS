@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, O&M referral, and falls risk. However, it does not explicitly mention assessing pouring tasks, handling breakable items, and judging container position, which are mentioned in the REFERENCE. The CANDIDATE is factually consistent with the SOURCE report, agreeing on age, diagnosis, history, findings, driving status, and management plans. There are no significant inconsistencies between the CANDIDATE and the REFERENCE. The CANDIDATE does not invent any content that is not supported by the SOURCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

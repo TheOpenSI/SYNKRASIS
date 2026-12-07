@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, it misses a few details and includes some minor invented content. Here are the main points:\n\n- **Coverage**: The CANDIDATE covers most of the important content, including the key vision issues, functional impacts on mobility and ADLs, and environmental considerations. However, it does not mention the planned ophthalmology assessment for YAG capsulotomy, the need to reconsider functional limitations after treatment, or the specific advice on bright-light transitions and step-edge visibility. It also does not mention the need to communicate post-treatment changes to the falls clinic and optometry team.\n\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE report, but it incorrectly states that the patient has a 4 XP near and 120\" stereoacuity, which is not mentioned in the SOURCE. The SOURCE only mentions 4 XP near and 120\" stereoacuity without specifying whether it is best-corrected.\n\n- **Hallucination**: The CANDIDATE invents the detail about 4 XP near and 120\" stereoacuity being best-corrected, which is not supported by the SOURCE. It also suggests that the patient should avoid multifocal lenses during mobility, which is not mentioned in the SOURCE or REFERENCE.\n\n- **Aligned**: The CANDIDATE could be used by an OT with minor edits to correct the invented content and add the missing details.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

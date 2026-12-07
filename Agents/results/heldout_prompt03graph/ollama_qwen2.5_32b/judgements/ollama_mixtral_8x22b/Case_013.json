@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and SOURCE, including key vision issues, task-level functional impacts, environmental considerations, falls risk, and OT considerations. However, there are a few gaps and some minor invented content. The CANDIDATE does not explicitly mention the importance of daily walking as an activity to preserve safely, nor does it suggest exploring shopping adaptations based on observed need rather than assumed dependence. Additionally, the CANDIDATE mentions the patient's driving status and potential driving restrictions, but does not explicitly state that further binocular visual-field assessment is planned, as mentioned in the REFERENCE. The CANDIDATE also invents some content, such as \"Greater dependence on others due to reduced confidence in spatial awareness\" and \"Ensure clear walkways and reduce clutter to minimize collision risks\", which are not directly supported by the SOURCE or REFERENCE, although they are reasonable functional inferences.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

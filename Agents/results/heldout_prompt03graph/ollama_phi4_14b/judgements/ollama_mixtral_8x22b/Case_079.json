@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, O&M referral considerations, and falls risk. However, it does not explicitly mention the potential impact of reduced contrast sensitivity on detecting objects in dim lighting, which is a clinically important factor in this case. The CANDIDATE is factually consistent with the SOURCE report and does not invent any content. However, it does not fully capture the severity of the falls risk, rating it as moderate rather than high as in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

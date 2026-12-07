@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the patient's reduced attention and fatigue, which are critical factors affecting his ability to compensate for the field loss.\n   - The CANDIDATE does not explicitly mention the need to assess the patient's participation and confidence in meaningful roles, which is important for therapy planning.\n   - The CANDIDATE does not mention the need to differentiate the exact contribution of field loss, attention, and other post-stroke impairments during mobility and ADLs.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, and management plan.\n   - The CANDIDATE accurately describes the patient's visual field loss and its impact on mobility and ADLs.\n   - The CANDIDATE correctly states that the patient is not driving.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any facts or findings that are not supported by the SOURCE or REFERENCE.\n\n4. **Alignment**:\n   - While the CANDIDATE is mostly aligned with the REFERENCE, it lacks some important details that would be necessary for an OT to fully understand and manage the patient's condition. The gaps in coverage, particularly regarding reduced attention and fatigue, and the need to differentiate the contributions of various impairments, are significant enough to require minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

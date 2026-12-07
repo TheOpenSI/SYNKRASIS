@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and invented content. For example, the CANDIDATE mentions \"mildly reduced contrast sensitivity\" as a key vision issue, which is present in the SOURCE, but it does not fully elaborate on its implications as seen in the REFERENCE. Additionally, the CANDIDATE suggests \"line guides\" as a task adaptation, which is not mentioned in the REFERENCE or SOURCE. The CANDIDATE also does not fully address the issue of workplace adjustments and the need for a task-specific work analysis as outlined in the REFERENCE. Despite these minor inconsistencies, the CANDIDATE generally aligns with the REFERENCE and SOURCE, providing a comprehensive overview of the patient's vision issues and their functional impacts.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

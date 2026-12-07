@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, O&M referral, and falls risk. However, it does not explicitly mention the need for interdisciplinary functional assessment or the potential for participation/confidence/roles to be affected by fatigue and reduced attention.\n\nThe CANDIDATE is factually consistent with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, and visual function findings. However, it does not mention the patient's atrial fibrillation and hypertension, which are noted in the SOURCE. This omission does not significantly impact the OT-facing summary.\n\nThe CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE. It provides a cautiously worded functional inference based on the documented findings.\n\nThe CANDIDATE could be used by an OT as a replacement for the REFERENCE, with minor edits needed to include the missing aspects mentioned above.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

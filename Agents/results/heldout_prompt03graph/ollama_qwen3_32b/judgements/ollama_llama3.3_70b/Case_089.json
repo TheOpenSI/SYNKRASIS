@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some minor details, such as the specific mention of \"dual-task walking\" and \"participation/confidence/roles\" in the REFERENCE, are not explicitly mentioned in the CANDIDATE. The CANDIDATE is generally consistent with the SOURCE report, with no major inconsistencies or invented content. Some minor rewording and reorganization of the REFERENCE content are present in the CANDIDATE, but these do not affect the overall accuracy or completeness of the summary.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

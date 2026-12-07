@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content present in the REFERENCE and the SOURCE. It accurately reflects the patient's age, diagnosis, history, findings, and management plan. The CANDIDATE also acknowledges the driving status of the patient and the need for further assessment. However, it does not invent any facts, findings, or recommendations that are not supported by the SOURCE. The CANDIDATE does not contradict the REFERENCE and can be used as a replacement for the REFERENCE with minor edits needed.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

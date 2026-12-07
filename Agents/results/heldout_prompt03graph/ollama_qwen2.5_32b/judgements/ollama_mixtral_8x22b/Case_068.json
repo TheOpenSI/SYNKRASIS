@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 3,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers many key vision issues and functional impacts, including central vision loss, contrast sensitivity, and depth perception. It also discusses the impact on mobility, ADLs/IADLs, participation, and environmental interaction. However, it misses some important details about the patient's work context and the fluctuating nature of his symptoms. The CANDIDATE is factually consistent with the SOURCE report, but it does not mention the patient's occupation or the variability of his symptoms with stress and prolonged work. The CANDIDATE does not invent anything but does not cover all the important content in the REFERENCE.\n\nOutput:\n{\"coverage\": 3, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

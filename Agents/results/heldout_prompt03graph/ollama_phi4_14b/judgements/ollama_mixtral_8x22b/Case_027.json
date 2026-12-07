@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations mentioned in the REFERENCE. It also remains consistent with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, and management plans. However, the CANDIDATE does not mention the patient's hearing impairment in the environmental interaction section, which is a gap in coverage. The CANDIDATE does not invent any information that is not supported by the SOURCE or the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

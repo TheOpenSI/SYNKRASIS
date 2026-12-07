@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and the SOURCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. The CANDIDATE identifies the central vision loss, reduced contrast sensitivity, and binocular acuity interference as key vision issues. It also addresses the impact of these issues on medication management, meal preparation, driving, and environmental interaction. However, the CANDIDATE does not mention the impact on social participation or communication, which is mentioned in the REFERENCE. The CANDIDATE also does not provide as detailed an assessment of the functional impact on medication management and meal preparation as the REFERENCE does. The CANDIDATE does not hallucinate any information, but it does not provide as much detail as the REFERENCE on some topics.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

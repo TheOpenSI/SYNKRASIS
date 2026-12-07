@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including the key vision issues, functional impacts, and environmental considerations. However, it omits some specific details, such as the patient's regular walking for exercise and the specific functional tasks to assess (e.g., pouring or positioning objects). The CANDIDATE also adds some minor details not present in the SOURCE, such as the specific near reading tasks and the use of consistent storage locations, but these are reasonable inferences.\n\nThe CANDIDATE is consistent with the SOURCE report in terms of age, diagnosis, history, and management. There are no significant factual inconsistencies. The CANDIDATE does not invent any major content that contradicts the SOURCE or REFERENCE.\n\n### Reasoning:\n- **Coverage**: The CANDIDATE covers most of the important content but misses a few specific details, such as the patient's regular walking and specific functional tasks.\n- **Factual Consistency**: The CANDIDATE is fully consistent with the SOURCE and does not contradict the REFERENCE.\n- **Hallucination**: The CANDIDATE does not invent any major content and only includes minor, reasonable inferences.\n\n### JSON Output:\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including the key vision issues, functional impacts, and OT considerations. However, there are a few gaps and minor inaccuracies:\n\n1. **Coverage:**\n   - The CANDIDATE does not explicitly mention the superior-temporal loss and its specific impact on lateral information detection.\n   - The CANDIDATE does not detail the need to assess specific home and work tasks for locating laterally positioned objects.\n   - The CANDIDATE lacks the specific recommendations for task-specific work analysis and reflowed or single-column text for work documents.\n\n2. **Factual Consistency:**\n   - The CANDIDATE correctly reports the patient's age, diagnosis, history, and management plan, aligning with the SOURCE.\n   - The CANDIDATE accurately mentions the patient's driving status and the need for specialist clearance.\n   - There is a minor inconsistency in the CANDIDATE where it mentions \"right-sided obstacle detection\" instead of \"bilateral side-search\" as in the REFERENCE.\n\n3. **Hallucination:**\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n   - The mention of \"right-sided obstacle detection\" is a reasonable functional inference and does not constitute a hallucination.\n\nDespite these minor gaps and inconsistencies, the CANDIDATE is generally comprehensive and accurate enough to be used by an OT with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

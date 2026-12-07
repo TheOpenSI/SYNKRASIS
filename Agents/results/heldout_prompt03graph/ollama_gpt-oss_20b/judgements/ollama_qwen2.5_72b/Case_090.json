@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, task-level functional impacts, and environmental considerations well. However, it does not mention the need for immediate supervision in high-risk public settings or the importance of assessing whether diplopia occurs within 20° of central fixation. It also lacks specific guidance on public transport and station access, which is important for maintaining independence.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it incorrectly classifies the falls risk as \"Moderate\" instead of \"High,\" which is a material inconsistency.\n- **Hallucination**: The CANDIDATE does not invent any significant content. It includes a minor suggestion about reading distant signage, which is not explicitly mentioned in the SOURCE but is a reasonable functional inference.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

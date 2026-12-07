@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and environmental considerations. However, it does not mention the specific impact on wide text layouts and the need to assess specific work tasks and environments. It also lacks the detailed considerations for return-to-work and community mobility, such as task-specific work analysis and reflowed text.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it does not mention the patient's use of single-vision distance spectacles and readers, which are important for understanding her visual management.\n- **Hallucination**: The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\nDespite these gaps, the CANDIDATE provides a comprehensive and usable summary for an OT, though some minor edits would be needed to include all important details.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

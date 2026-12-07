@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"4 XP near\" as a key vision issue, which is not explicitly mentioned in the REFERENCE, and may not be directly relevant to the patient's functional difficulties. Additionally, the CANDIDATE suggests using \"tactile markers on chair arms\" as a strategy, which is not mentioned in the REFERENCE. The CANDIDATE also incorrectly classifies the falls risk level as \"Moderate\", whereas the REFERENCE classifies it as \"High\". \n\nDespite these minor issues, the CANDIDATE provides a comprehensive overview of the patient's vision issues and their impact on daily life, and offers relevant suggestions for OT interventions.\n\n{\"coverage\": 5, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

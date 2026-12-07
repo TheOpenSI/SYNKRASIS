@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some details, such as the specific mention of \"avoidance of multifocals on stairs if safer alternatives are available\" and explicit discussion of \"priority environmental assessment\" of the garage-to-house route, are not directly addressed or are somewhat rephrased. The CANDIDATE also introduces some new points, such as the consideration of tactile markers and auditory aids for task adaptations, which, while reasonable, are not present in the REFERENCE or SOURCE. The factual consistency with the SOURCE report is generally good, with the CANDIDATE accurately reflecting the patient's age, diagnosis, history, and driving status. There are no major hallucinations or inventions of critical facts, though some inferences about potential adaptations and strategies are introduced without direct basis in the SOURCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 4, \"aligned\": \"yes\"}"
+}

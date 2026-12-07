@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inconsistencies. For example, the CANDIDATE mentions \"binocular acuity and contrast sensitivity affecting the ability to judge steps and other depth-related tasks,\" which is not explicitly stated in the REFERENCE or SOURCE. Additionally, the CANDIDATE classifies the falls risk level as \"Moderate,\" whereas the REFERENCE classifies it as \"Low.\" The CANDIDATE also invents some minor content, such as the suggestion to \"review the patient's mobility in dim entrances and unfamiliar public buildings,\" which is not supported by the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

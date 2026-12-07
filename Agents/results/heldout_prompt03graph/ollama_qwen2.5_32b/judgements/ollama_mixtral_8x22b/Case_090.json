@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE covers most of the important content in the REFERENCE, including the key vision issues, functional impacts, environmental considerations, and falls risk. However, it does not mention the need for prompt medical investigation of the acquired strabismus or the recommendation for single-vision distance spectacles for walking and stairs. The CANDIDATE is factually consistent with the SOURCE, but it does not mention the medical assessment required to investigate the cause of the acquired vertical strabismus. The CANDIDATE does not invent anything, but it does not cover all the important content in the REFERENCE. Therefore, the CANDIDATE could not be used by an OT as a replacement for the REFERENCE without minor edits.\n\nOutput:\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage:**\n   - The CANDIDATE does not mention the need to assess the impact on community, leisure, and social participation.\n   - The CANDIDATE does not explicitly mention the need to assess phone accessibility and ability to make contact after an incident.\n   - The CANDIDATE does not include the specific recommendation to confirm that auditory alerts or verbal cues are audible and distinguishable before relying on them.\n\n2. **Factual Consistency:**\n   - The CANDIDATE states that the patient has \"full to confrontation\" visual fields, which is slightly different from the SOURCE and REFERENCE, which mention formal field testing detected defects not seen on screening.\n   - The CANDIDATE mentions \"potential difficulty carrying objects through doorways and narrow passageways\" without specific supporting evidence from the SOURCE.\n\n3. **Hallucination:**\n   - The CANDIDATE does not invent any significant content that is not supported by the SOURCE or REFERENCE.\n\nOverall, the CANDIDATE is a strong summary that could be used by an OT with minor edits to address the gaps mentioned.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

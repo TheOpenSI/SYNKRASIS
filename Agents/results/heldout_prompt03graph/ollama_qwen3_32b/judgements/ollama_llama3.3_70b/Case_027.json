@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content present in the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inventions. For instance, the CANDIDATE mentions \"sensor lighting\" for stairs, which is not present in the REFERENCE or SOURCE. Additionally, the CANDIDATE suggests exploring \"text-to-speech technology\" for correspondence and shopping lists, which, while reasonable, is not explicitly mentioned in the REFERENCE or SOURCE. The CANDIDATE also invents the idea of a \"falls alarm\" without support from the SOURCE or REFERENCE. Despite these minor issues, the CANDIDATE remains largely consistent with the SOURCE and REFERENCE, capturing the essential clinical and functional content.\n\n{\"coverage\": 5, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, falls risk, and OT considerations. However, it does not explicitly mention the impact on driving and transport, which is discussed in the REFERENCE. The CANDIDATE is factually consistent with the SOURCE report and does not contradict the REFERENCE. There are no hallucinations or invented content in the CANDIDATE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

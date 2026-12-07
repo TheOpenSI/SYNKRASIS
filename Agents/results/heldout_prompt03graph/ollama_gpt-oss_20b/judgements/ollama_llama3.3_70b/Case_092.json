@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and nuances from the REFERENCE are not present in the CANDIDATE, such as the specific mention of assessing how the patient identifies medicines, distinguishes doses, reads expiry information, and verifies instructions. Additionally, the CANDIDATE does not explicitly mention the potential effects on food labels, recipes, correspondence, and digital interfaces. The CANDIDATE also introduces some minor invented content, such as suggesting the use of raised symbols for labeling containers, which is not present in the SOURCE or REFERENCE. Overall, the CANDIDATE is largely consistent with the SOURCE and REFERENCE, but with some minor gaps and inventions.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and nuances from the REFERENCE are not fully captured or are slightly rephrased in the CANDIDATE. For example, the CANDIDATE mentions \"potential social withdrawal\" due to poor face recognition, whereas the REFERENCE suggests exploring whether central vision loss affects social recognition, leisure, or community participation. Additionally, the CANDIDATE invents some minor content, such as mentioning \"glucose-monitoring numbers\" and \"expiry-date identification,\" which are not present in the SOURCE or REFERENCE. Despite these minor gaps and inventions, the CANDIDATE remains largely consistent with the SOURCE report and does not introduce any major inconsistencies.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

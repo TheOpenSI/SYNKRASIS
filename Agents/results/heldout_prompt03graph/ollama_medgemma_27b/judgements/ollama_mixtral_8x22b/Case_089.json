@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE, although it misses some specific considerations for ADLs/IADLs and participation/confidence/roles. It is factually consistent with the SOURCE report and does not invent any content. However, it does not provide the same level of detail as the REFERENCE in some areas, and the CANDIDATE does not fully cover all the important content in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

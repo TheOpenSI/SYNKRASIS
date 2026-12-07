@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations present in the REFERENCE. The CANDIDATE accurately reflects the patient's age, diagnosis, history, and management plan in the SOURCE report, demonstrating factual consistency. However, the CANDIDATE does not explicitly mention the \"peripheral field / spatial awareness loss phenotype\" mentioned in the SOURCE, which could be considered a minor gap in coverage. The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

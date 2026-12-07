@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations present in the REFERENCE. It also remains consistent with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, and management plans. However, the CANDIDATE summary does invent some content not directly supported by the SOURCE or the REFERENCE. For instance, it suggests possible impacts on pouring, cooking, and medication management, as well as reading signage and locating objects in cluttered environments, which are not explicitly mentioned in the SOURCE or the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations present in the REFERENCE. It accurately reflects the SOURCE report regarding the patient's age, diagnosis, history, and management plan. However, the CANDIDATE does not explicitly mention the patient's driving status, which is present in both the SOURCE and REFERENCE. The CANDIDATE also does not invent any content that is not supported by the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

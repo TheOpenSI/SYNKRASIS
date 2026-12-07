@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content present in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"stopped fine-detail hobbies\" which is not present in the SOURCE or REFERENCE. Additionally, the CANDIDATE suggests the patient may experience \"reduced confidence in tasks requiring central vision or contrast perception\" which is not explicitly stated in the SOURCE or REFERENCE. Despite these minor issues, the CANDIDATE provides a comprehensive overview of the patient's vision issues and their functional impacts, and aligns well with the REFERENCE.\n\n{\"coverage\": 5, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, but there are a few gaps and minor inconsistencies. Here are the main points:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and environmental considerations well. However, it misses some specific details, such as the need to assess the complete insertion and removal sequence of scleral lenses, the importance of non-slip surfaces, and the potential for training another support person. It also does not mention the need to assess stair performance with both optical conditions separately.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE report. However, it incorrectly states the falls risk level as \"moderate\" instead of \"high,\" which is a significant inconsistency.\n- **Hallucination**: The CANDIDATE does not invent any significant new content. The only minor issue is the incorrect falls risk level, but this is more of a factual inconsistency than a hallucination.\n\nOverall, the CANDIDATE is quite comprehensive and could be used by an OT with minor edits to correct the falls risk level and add a few specific details.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

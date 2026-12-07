@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and specific recommendations from the REFERENCE are not present in the CANDIDATE, such as the suggestion to use text-to-speech software or to assess workstation placement. The CANDIDATE also introduces some minor, reasonable inferences not explicitly stated in the SOURCE or REFERENCE, such as the potential benefit of tactile cues in narrow bathroom spaces. These inferences are cautious and do not contradict the SOURCE or REFERENCE. The CANDIDATE is factually consistent with the SOURCE report and does not invent any major or misleading content.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

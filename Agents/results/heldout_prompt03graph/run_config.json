@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06T10:47:15",
+  "models": [
+    "ollama:gpt-oss:20b",
+    "ollama:qwen3:32b",
+    "ollama:qwen2.5:32b",
+    "ollama:phi4:14b",
+    "ollama:medgemma:27b"
+  ],
+  "judges": [
+    "ollama:qwen2.5:72b",
+    "ollama:llama3.3:70b",
+    "ollama:mixtral:8x22b"
+  ],
+  "prompt_version": "0_3_graph",
+  "judge_prompt_version": "judge_0_2",
+  "case_ids": [
+    "010",
+    "013",
+    "015",
+    "016",
+    "017",
+    "020",
+    "024",
+    "027",
+    "028",
+    "039",
+    "043",
+    "044",
+    "054",
+    "055",
+    "058",
+    "059",
+    "061",
+    "062",
+    "063",
+    "068",
+    "069",
+    "078",
+    "079",
+    "089",
+    "090",
+    "092",
+    "095",
+    "096",
+    "098",
+    "100"
+  ],
+  "ollama_options": {
+    "num_ctx": 16384,
+    "seed": 42
+  },
+  "openai_settings": "temperature=1 (model default), seed=42",
+  "generations_per_case": 1,
+  "graph_path": "Agents/data/graph/graph_qwen2.5_72b.json"
+}

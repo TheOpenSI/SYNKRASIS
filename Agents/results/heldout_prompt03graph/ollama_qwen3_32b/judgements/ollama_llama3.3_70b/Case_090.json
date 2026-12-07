@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"absent reliable stereoacuity\" which is not explicitly stated in the SOURCE, and also suggests that \"pouring, cooking, and medication management\" may be affected by depth perception issues, which is not mentioned in the REFERENCE or SOURCE. Additionally, the CANDIDATE's falls risk level assessment is \"Moderate\", whereas the REFERENCE assesses it as \"High\". \n\nDespite these minor issues, the CANDIDATE provides a comprehensive overview of the case and covers most of the essential points, making it a useful summary for OT purposes.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

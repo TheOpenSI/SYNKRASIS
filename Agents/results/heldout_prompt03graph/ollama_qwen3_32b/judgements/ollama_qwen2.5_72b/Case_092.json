@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and falls risk. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE mentions the central scotoma, reduced binocular acuity, and contrast sensitivity, which are well-covered.\n   - It also discusses the functional impacts on mobility, falls, ADLs, and IADLs, including medication management, reading, and driving.\n   - However, it does not explicitly mention the need to assess the kitchen misstep in context and the potential role of the kitchen layout.\n   - The CANDIDATE also lacks a specific mention of the need to assess the patient's wife's availability for support.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE and REFERENCE.\n   - It correctly identifies the patient's age, diagnosis, history, and visual findings.\n   - It accurately mentions the patient's driving status and the need for retinal assessment.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant facts or findings that are not supported by the SOURCE.\n   - It does not make any misleading or majorly incorrect statements.\n\nOverall, the CANDIDATE is a strong summary that could be used by an OT with minor edits to include the context of the kitchen misstep and the assessment of the patient's wife's availability.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

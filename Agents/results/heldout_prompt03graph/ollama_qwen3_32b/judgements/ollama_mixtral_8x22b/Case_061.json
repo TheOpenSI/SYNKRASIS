@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and falls risk mentioned in the REFERENCE. However, it introduces some minor invented content, such as the mention of mildly reduced stereopsis and its potential impact on depth perception. This is not mentioned in the SOURCE or REFERENCE. The CANDIDATE also discusses self-care and household management tasks, which are not covered in the REFERENCE. Despite these differences, the CANDIDATE does not contradict the SOURCE or REFERENCE in any significant way and does not invent any major content.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the patient's reading difficulty as specifically as the REFERENCE (e.g., difficulty finding the next line when reading).\n   - The CANDIDATE does not mention the lack of macular sparing and its implications for reading.\n   - The CANDIDATE does not explicitly mention the need to assess performance changes with fatigue, dual-task demands, walking speed, conversation, or carrying objects.\n   - The CANDIDATE does not mention the need to assess specific ADLs/IADLs such as locating items in cupboards, on benches, or during grooming and meal preparation.\n\n2. **Factual Consistency**:\n   - The CANDIDATE states the patient's visual acuity (VA) as 6/7.5, which is correct, but it does not mention the best-corrected VA for distance (6/9 for OD, 6/7.5 for OS, and 6/7.5 for OU).\n   - The CANDIDATE does not mention the patient's near VA (N8 OU with readers, N6 OU with add).\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any content that is not supported by the SOURCE or REFERENCE.\n\n4. **Alignment**:\n   - The CANDIDATE could be used by an OT as a replacement for the REFERENCE with minor edits to address the gaps mentioned.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

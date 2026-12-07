@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and environmental considerations mentioned in the REFERENCE. However, it does not explicitly mention the need for a fluctuation-aware assessment or the use of wraparound eyewear. It also introduces some additional content, such as the assessment of gait pattern for freezing or hesitancy, the use of a drop-holding device or assistance for eye-drop application, and the recommendation of high-contrast task lighting for reading or screen use. These are not supported by the SOURCE and can be considered minor hallucinations. The CANDIDATE also rates the falls risk as high, which is not consistent with the REFERENCE or the SOURCE. Despite these issues, the CANDIDATE could still be used by an OT as a replacement for the REFERENCE, but some minor edits would be needed.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

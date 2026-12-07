@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 3,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE does a good job of identifying key vision issues and their functional impacts on the patient's mobility, daily living activities, and roles. However, it does not cover the impact on the patient's work, which is important as the patient works full-time at a desk and walks between buildings on campus. The CANDIDATE also focuses on self-care and household management tasks, which are not emphasized in the REFERENCE. The CANDIDATE does not invent anything but omits some key considerations related to the patient's work and does not provide specific strategies for managing work tasks, which are important for an OT-facing summary. Therefore, while the CANDIDATE covers some important content, it does not fully align with the REFERENCE and lacks some important functional considerations.\n\n{\"coverage\": 3, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}
