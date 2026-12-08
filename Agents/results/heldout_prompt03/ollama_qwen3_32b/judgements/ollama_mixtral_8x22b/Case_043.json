@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and environmental considerations from the REFERENCE, but it omits some details and adds some minor inventions. The CANDIDATE accurately notes the right homonymous hemianopia, reading difficulty, binocular disparity at near, and mild contrast sensitivity deficit as key vision issues. However, it does not mention the absence of macular sparing, which may contribute to line-finding and reading difficulties.\n\nThe CANDIDATE is factually consistent with the SOURCE report regarding the patient's age, diagnosis, history, and management plan. However, it does not discuss the driving status, which is mentioned in the SOURCE report. The CANDIDATE does not contradict the REFERENCE, but it does not cover all the details included in the REFERENCE, such as falls risk level, specific OT considerations for ADLs/IADLs, and participation and community access.\n\nThe CANDIDATE does not invent any major facts or findings, but it does include some minor invented content. For example, it suggests the use of line markers, magnifiers, or text-to-speech software to compensate for line-finding difficulties, which is not mentioned in the SOURCE or REFERENCE. However, these are cautious \"assess whether...\" or \"may...\" statements linked to a documented finding, so they are not considered hallucinations.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and environmental considerations well. However, it lacks some specific details, such as the need to assess stairs and kerbs in specific settings (e.g., railway stations), and the importance of high-contrast edges and good lighting. The CANDIDATE also does not mention the need to assess whether diplopia occurs within 20° of central fixation and the advice to not drive until this is clarified.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it incorrectly states that the patient has been advised not to drive until diplopia is controlled, which is not explicitly mentioned in the SOURCE. The SOURCE only mentions that the patient should not drive until diplopia within central fixation is clarified and satisfactorily controlled.\n- **Hallucination**: The CANDIDATE does not invent any major content, but it does include a minor hallucination by stating that the patient has been advised not to drive until diplopia is controlled, which is not supported by the SOURCE.\n\nGiven these points, the CANDIDATE could be used by an OT with minor edits to address the gaps and inconsistencies.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"yes\"}"
+}

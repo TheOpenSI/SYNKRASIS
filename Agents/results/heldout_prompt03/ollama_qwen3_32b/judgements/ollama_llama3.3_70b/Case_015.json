@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and nuances from the REFERENCE are not fully captured or are slightly rephrased in the CANDIDATE. For instance, the CANDIDATE mentions \"multifocal use outdoors\" contributing to visual fatigue, which is not explicitly stated in the REFERENCE but can be inferred from the discussion on progressive lenses. The CANDIDATE also invents some minor content, such as suggesting the use of \"tactile markers for volume levels\" for pouring, which, while reasonable, is not directly mentioned in the SOURCE or REFERENCE. Overall, the CANDIDATE is largely consistent with the SOURCE report and does not introduce significant inconsistencies.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

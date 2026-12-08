@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some gaps and inconsistencies. For example, the CANDIDATE does not explicitly mention the patient's reading difficulties and loss of line beginnings, which are noted in the REFERENCE. Additionally, the CANDIDATE's assessment of the falls risk level as \"Moderate\" contradicts the REFERENCE's assessment of \"High\". The CANDIDATE also introduces some content not supported by the SOURCE, such as the potential for social isolation due to decreased mobility and participation in usual activities, which could be considered an invention.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

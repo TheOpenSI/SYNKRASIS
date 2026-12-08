@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, it lacks some specific details and recommendations that are present in the REFERENCE. For example, it does not mention the need to assess screen-based work during different times of the day, the importance of work pacing, or the specific need for O&M assessment if difficulties persist. Additionally, the CANDIDATE does not fully address the fluctuating nature of the symptoms and the need to ensure strategies remain effective during poorer visual periods.\n\nThe CANDIDATE is generally factually consistent with the SOURCE, but it introduces a minor inconsistency by mentioning \"binocular alignment imbalance near\" (4 prism dioptres exophoria near) without specifying that this is only at near and not at distance, which could be misleading.\n\nThe CANDIDATE does not introduce any major hallucinations, but it does add some minor details that are not explicitly supported by the SOURCE, such as the specific mention of \"reduced central acuity and contrast sensitivity OD may impact tasks requiring detail vision, such as reading labels, medication management, identifying objects at a distance, or using digital devices.\"\n\nOverall, the CANDIDATE is a useful summary but would benefit from minor edits to align more closely with the REFERENCE and SOURCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

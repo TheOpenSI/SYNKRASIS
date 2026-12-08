@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and additions. For example, the CANDIDATE mentions \"binocular alignment (4 XP near)\" as a key vision issue, which is not highlighted in the REFERENCE. Additionally, the CANDIDATE suggests using \"text-to-speech or audio-assisted tools for bus route verification\" without explicitly mentioning the patient's mild hearing impairment, which might affect the usability of such tools. The CANDIDATE also invents some content, such as recommending \"high-contrast markings (e.g., tactile indicators, bright tape) for steps and path edges\" and \"clothing with high-contrast patterns to enhance visibility of surroundings,\" which are not mentioned in the REFERENCE or SOURCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

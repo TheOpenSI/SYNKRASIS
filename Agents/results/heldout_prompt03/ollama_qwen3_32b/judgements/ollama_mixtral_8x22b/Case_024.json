@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": " Reasoning:\n\nThe CANDIDATE summary does a fairly good job of covering the important content present in the REFERENCE. However, it does miss some key points such as the impact of fatigue and reduced attention on the patient's ability to compensate for the field loss. It also introduces some minor inconsistencies, such as mentioning binocular misalignment, which is not present in the SOURCE, and the absence of habitual spectacles during part of the assessment, which is not explicitly mentioned as a problem in the SOURCE. The CANDIDATE also invents some content, such as the recommendation for a long-cane use and the mention of 'no-driving status', which is not directly supported by the SOURCE. The CANDIDATE also misjudges the falls risk level as 'moderate', while the REFERENCE clearly states it as 'high'.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

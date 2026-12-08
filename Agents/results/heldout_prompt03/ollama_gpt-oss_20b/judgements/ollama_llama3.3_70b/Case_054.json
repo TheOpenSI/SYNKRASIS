@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some details, such as the specific mention of \"road-crossing demands\" and \"dual-task mobility\" in the REFERENCE, are not explicitly mentioned in the CANDIDATE. Additionally, the CANDIDATE introduces some new suggestions, like the use of a walking cane or stick for tactile feedback, which, while reasonable, are not directly supported by the SOURCE or REFERENCE. The CANDIDATE is generally consistent with the SOURCE report and does not contain major inconsistencies. The hallucination score is high because, aside from minor suggestions, the CANDIDATE does not invent significant facts or findings not supported by the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

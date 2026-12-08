@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content present in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some minor details and specific recommendations from the REFERENCE are not fully captured or are slightly rephrased in the CANDIDATE. For instance, the CANDIDATE mentions the potential use of a guide dog, which is not explicitly mentioned in the REFERENCE, but this can be considered a reasonable inference rather than an invention of fact. The CANDIDATE also maintains consistency with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, and findings without introducing contradictions. The only potential minor inconsistency is in the emphasis or detail of certain aspects, but these do not constitute material inconsistencies. There is no major invented content in the CANDIDATE that would significantly mislead an OT; the information is largely consistent with the SOURCE and REFERENCE, making it suitable for use by an OT with minor edits.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE covers most of the important content from the REFERENCE and SOURCE, but there are a few gaps and some minor inaccuracies. The CANDIDATE does not mention the specific visual acuity and visual field test results, which are important for understanding the severity of the condition. Additionally, the CANDIDATE incorrectly states that the patient has 4 PD exophoria at near, which is not supported by the SOURCE (the correct finding is 4 XP near). The CANDIDATE also does not mention the specific functional impacts on ADLs and participation as comprehensively as the REFERENCE. However, the CANDIDATE does provide a thorough and clinically relevant summary of the case, with many of the key points accurately covered.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

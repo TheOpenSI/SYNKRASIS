@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some details, such as the specific mention of \"visually repetitive environments, crowds and limited stable reference points\" as challenging contexts, are not explicitly mentioned in the CANDIDATE. Additionally, the CANDIDATE introduces some minor details not present in the REFERENCE, such as the suggestion of using \"tactile markers\" or \"auditory cues\" for navigation, which, while reasonable, are not directly supported by the SOURCE. The CANDIDATE is generally consistent with the SOURCE and REFERENCE, accurately conveying the patient's condition, symptoms, and planned management, including the trial of a Fresnel prism and referral to an ophthalmology/orthoptic strabismus service.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

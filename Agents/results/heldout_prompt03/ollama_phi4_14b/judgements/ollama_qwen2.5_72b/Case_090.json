@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and environmental considerations. However, it does not mention the need to assess the impact of diplopia on lower-shelf access or ground-level tasks, which is present in the REFERENCE. Additionally, the CANDIDATE does not explicitly mention the need to assess the patient's ability to recognize and respond safely to diplopia, which is important for mobility safety.\n\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it incorrectly states the falls risk level as \"Moderate\" instead of \"High.\" This is a significant discrepancy given the patient's history of near-falls and the need for urgent medical investigation.\n\n- **Hallucination**: The CANDIDATE does not invent any significant content. It accurately reflects the patient's history, diagnosis, and management plan. The mention of reduced contrast sensitivity is a cautious inference based on the mild reduction noted in the SOURCE, and it is reasonable to include it as a potential factor affecting visual acuity.\n\n- **Aligned**: The CANDIDATE could be used by an OT with minor edits to address the gaps and the incorrect falls risk level.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

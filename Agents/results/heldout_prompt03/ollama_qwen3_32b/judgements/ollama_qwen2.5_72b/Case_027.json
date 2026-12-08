@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary is comprehensive and aligns well with the REFERENCE and SOURCE. It covers most of the important content, including key vision issues, functional impacts, environmental considerations, and recommendations for OT and O&M. However, there are a few minor gaps and some minor invented content:\n\n### Gaps:\n- The CANDILATE does not explicitly mention the need to assess the daughter's capacity to provide support, which is a key point in the REFERENCE.\n- The CANDIDATE does not mention the need to review the daughter’s role and capacity, which is important for ensuring the daughter can provide the necessary support.\n\n### Invented Content:\n- The CANDIDATE mentions \"reinforce use of single-vision lenses on stairs\" as a recommendation, which is not explicitly mentioned in the SOURCE or REFERENCE. While this is a reasonable recommendation, it is not directly supported by the SOURCE.\n\n### Reasoning:\nThe CANDIDATE is mostly accurate and comprehensive, covering most of the important points from the REFERENCE and SOURCE. The minor gaps and invented content do not significantly impact the overall clinical and functional content. The CANDIDATE could be used by an OT with minor edits to address the gaps and remove the minor invented content.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"yes\"}\n```"
+}

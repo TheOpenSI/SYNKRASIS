@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n1. **Coverage:**\n   - The CANDIDATE includes key vision issues, task-level functional impacts, environmental considerations, and falls risk, but it lacks specific details about the superior-temporal loss and its impact on lateral information detection.\n   - It also does not mention the specific visual demands of her work role or the need for task-specific work analysis, which are important for return-to-work strategies.\n   - The CANDIDATE does not explicitly mention the need to avoid scripted scanning routines unless individually taught and validated.\n\n2. **Factual Consistency:**\n   - The CANDIDATE is generally consistent with the SOURCE report, but it does not mention the ongoing endocrinology follow-up, which is noted in the SOURCE.\n   - The CANDIDATE also does not specify the need for specialist low-vision and O&M assessment, which is mentioned in the SOURCE management plan.\n\n3. **Hallucination:**\n   - The CANDIDATE does not invent any significant content that is not supported by the SOURCE or REFERENCE. It includes reasonable, cautiously worded functional inferences.\n\n4. **Alignment:**\n   - The CANDIDATE could be used by an OT as a replacement for the REFERENCE with some minor edits to include the missing details and specific recommendations.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

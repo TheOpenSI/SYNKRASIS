@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and falls risk. However, there are a few gaps and some minor invented content:\n\n1. **Coverage**:\n   - The CANDIDATE covers most of the key vision issues, functional impacts, and environmental considerations.\n   - It mentions the need for O&M assessment and environmental modifications, which aligns with the REFERENCE.\n   - However, it does not explicitly mention the need for a task-specific work analysis or the importance of centrally organizing digital content, which are important points in the REFERENCE.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE report.\n   - It accurately mentions the patient's age, diagnosis, history, and current management plan.\n   - The CANDIDATE correctly states that the patient is not driving and is working with OT on community mobility and return-to-work strategies.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any major content.\n   - It mentions a \"binocular coordination at near (4 XP)\" issue, which is a reasonable inference based on the SOURCE report but is not explicitly stated in the SOURCE or REFERENCE.\n   - The CANDIDATE suggests using high-contrast striping and rulers, which are reasonable recommendations but not specifically mentioned in the SOURCE or REFERENCE.\n\nGiven these points, the CANDIDATE could be used by an OT with minor edits to include the missing points from the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some minor details, such as the specific mention of reviewing other frequently used indoor and outdoor routes for similar transitions, are not explicitly stated in the CANDIDATE. The CANDIDATE is factually consistent with the SOURCE report, with no major inconsistencies identified. There is some minor invented content, such as the suggestion to use lamps with adjustable brightness and color temperature to reduce glare, which is not directly supported by the SOURCE. However, this suggestion is a reasonable inference based on the patient's visual complaints.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 4, \"aligned\": \"yes\"}"
+}

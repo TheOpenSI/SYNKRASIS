@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, task-level functional impacts, environmental considerations, and falls risk. However, it does not mention the specific need to assess the complete drop-administration task, including opening the container, gripping, squeezing, aiming, head positioning, and confirming drop delivery. It also does not explicitly discuss the need to explore the usability of wraparound eyewear for wind exposure and the importance of reassessing OT needs after the planned eye-care review.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it does not mention the specific visual acuity findings (e.g., best-corrected distance VA) and the specific management plan details (e.g., lid hygiene and warm compresses). It also does not mention the specific IOP findings.\n- **Hallucination**: The CANDIDATE does not invent any significant content. It mentions potential risks in other fine-motor tasks (e.g., medication handling, dressing) when vision fluctuates, which is a reasonable functional inference.\n\nDespite these minor gaps and omissions, the CANDIDATE is still a useful and mostly accurate summary that an OT could use with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

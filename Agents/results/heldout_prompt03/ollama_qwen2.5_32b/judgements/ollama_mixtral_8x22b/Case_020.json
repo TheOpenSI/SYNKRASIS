@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations present in the REFERENCE. It accurately reflects the SOURCE report regarding the patient's age, diagnosis, history, and management plans. However, the CANDIDATE does not explicitly mention the patient's driving status or the recommendation for avoiding progressive use on stairs. The CANDIDATE does not invent anything, but it does not discuss the patient's driving status as thoroughly as the REFERENCE does. The CANDIDATE could be used by an OT as a replacement for the REFERENCE, but some minor edits would be needed to ensure all clinically and functionally important content is covered.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

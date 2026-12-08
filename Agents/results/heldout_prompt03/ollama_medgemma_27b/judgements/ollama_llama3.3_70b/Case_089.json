@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, it does not explicitly mention the patient's history of polypharmacy and the potential need to review the medication process, which is mentioned in the REFERENCE. Additionally, the CANDIDATE does not explicitly state the falls risk level as \"high\" like the REFERENCE. The CANDIDATE is generally consistent with the SOURCE report and does not introduce any major inconsistencies. There is no significant invented content in the CANDIDATE, as it sticks closely to the information provided in the SOURCE and REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

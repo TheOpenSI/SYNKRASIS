@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including the key vision issues, functional impacts, and vision-informed OT considerations. However, there are a few gaps and some minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE mentions the key vision issues (left homonymous hemianopia, reduced contrast sensitivity, and fatigue/reduced attention) and their functional impacts on mobility, ADLs/IADLs, and participation.\n   - It also discusses environmental considerations and the need for O&M input, which are important.\n   - However, it does not explicitly mention the need to assess whether the patient misses grooming items, food, clothing, call-bell controls, or wheelchair/walker components on the left, which is a specific point in the REFERENCE.\n   - The CANDIDATE also does not mention the need to coordinate observations with the MDT team to distinguish visual-field loss from broader attention, language, or cognitive effects.\n   - The CANDIDATE does not mention the need to ensure staff do not approach or place essential items exclusively on the impaired side without an agreed therapeutic rationale.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE and REFERENCE, but it incorrectly classifies the falls risk level as \"moderate\" instead of \"high,\" which is a significant inconsistency.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any major content that is not supported by the SOURCE or REFERENCE.\n\nGiven these points, the CANDIDATE is mostly aligned with the REFERENCE but has a few gaps and one significant inconsistency in the falls risk level.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

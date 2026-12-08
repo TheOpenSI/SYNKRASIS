@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, but there are a few notable gaps and some minor invented content. The CANDIDATE does not mention the absence of macular sparing, which is important for understanding the extent of the visual field loss and its impact on reading. It also does not explicitly mention the need to assess performance changes with fatigue, dual-task demands, or carrying objects, which are important for comprehensive functional assessment. Additionally, the CANDIDATE incorrectly states that the patient has a binocular disparity at near (4 XP near), which is not a significant issue in the SOURCE report. The CANDIDATE also rates the falls risk as moderate instead of high, which is a material inconsistency.\n\nHere is the JSON object with the scores and alignment decision:\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary is comprehensive and aligns well with the REFERENCE and SOURCE. It covers most of the important content, including key vision issues, functional impacts, environmental considerations, and referral considerations. However, there are a few minor gaps and some additional detail that could be included.\n\n### Reasoning:\n- **Coverage**: The CANDIDATE covers most of the important content, including peripheral field loss, functional impacts on mobility and ADLs, environmental considerations, and falls risk. It also includes detailed recommendations for OT assessments and interventions. However, it does not explicitly mention the need to assess whether peripheral loss interferes with locating products, navigating aisle-end displays, managing a trolley, or carrying items while maintaining hazard awareness during shopping, which is a specific point in the REFERENCE.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE and REFERENCE. It accurately reports the patient's age, diagnosis, history, visual findings, and management plan.\n- **Hallucination**: The CANDIDATE does not invent any significant content. It provides cautious and reasonable functional inferences based on the documented findings.\n\n### JSON Output:\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

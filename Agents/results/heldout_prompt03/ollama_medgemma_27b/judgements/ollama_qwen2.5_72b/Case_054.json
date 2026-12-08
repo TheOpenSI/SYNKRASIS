@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including the key vision issues, functional impacts, and clinical considerations. However, it is missing some specific details and recommendations, such as the impact of fatigue on visual scanning, the need to assess performance at different fatigue levels, and the detailed environmental and support strategies. Additionally, the CANDIDATE does not mention the patient's return to part-time desk work with modifications or the specific need to coordinate findings with neurology, GP, and neuro-rehabilitation providers.\n\nThe CANDIDATE is factually consistent with the SOURCE and does not introduce any hallucinations. It accurately reflects the patient's age, diagnosis, history, findings, driving status, and management plan.\n\nHere is the JSON object with the scores and alignment:\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

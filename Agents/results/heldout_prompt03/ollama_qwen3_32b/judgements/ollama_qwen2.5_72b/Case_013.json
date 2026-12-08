@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, and environmental considerations. However, it lacks some specific details and recommendations found in the REFERENCE, such as the need to assess spontaneous scanning and divided visual attention during specific tasks. Additionally, the CANDIDATE introduces some minor factual inconsistencies, such as the mention of a cane or walker, which are not supported by the SOURCE. There are no major hallucinations, but some minor invented content is present.\n\nHere is the reasoning and the JSON object:\n\nThe CANDIDATE summary is thorough and covers most of the important content from the REFERENCE and SOURCE. It accurately describes the patient's context, key vision issues, and functional impacts, including mobility and falls, ADLs/IADLs, participation and confidence, and environmental interaction. However, it lacks some specific details and recommendations found in the REFERENCE, such as the need to assess spontaneous scanning and divided visual attention during specific tasks. The CANDIDATE also introduces some minor factual inconsistencies, such as the mention of a cane or walker, which are not supported by the SOURCE. There are no major hallucinations, but some minor invented content is present. Overall, the CANDIDATE could be used by an OT with minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"yes\"}"
+}

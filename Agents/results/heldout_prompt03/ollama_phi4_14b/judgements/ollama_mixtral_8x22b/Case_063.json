@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, O&M / referral / support considerations, and falls risk. However, it does not discuss the patient's driving status in detail, and it does not mention the need to assess phone accessibility and ability to make contact after an incident if near-collisions progress to falls.\n\nThe CANDIDATE is largely factually consistent with the SOURCE report, although it does not mention the patient's use of single-vision distance spectacles for mobility and readers for near. It also does not mention the patient's hypertension and antihypertensive medication. However, these omissions are not significant for the OT-facing summary.\n\nThe CANDIDATE does not invent any content that is not supported by the SOURCE report or the REFERENCE. It provides cautiously worded functional inferences based on the documented findings, such as the potential challenges with reading labels or instructions if contrast sensitivity is insufficient in low-light conditions.\n\nOverall, the CANDIDATE could be used by an OT as a replacement for the REFERENCE, although some minor edits might be needed to include the patient's driving status and the need to assess phone accessibility.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

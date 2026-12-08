@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, it lacks some specific details and recommendations found in the REFERENCE. For example, it does not mention the patient's specific driving limitations (avoiding windy or late-day trips if symptomatic) or the need to assess function at different times and under relevant conditions, including after sustained reading and during outdoor exposure. Additionally, the CANDIDATE does not explicitly mention the need to assess garden routes, paver stability, and other specific gardening tasks.\n\nThere are no significant factual inconsistencies with the SOURCE report, and the CANDIDATE does not invent any content that is not supported by the SOURCE. However, it could be more aligned with the REFERENCE by including more specific functional and environmental recommendations.\n\n### Reasoning\n- **Coverage**: The CANDIDATE covers most of the important content but lacks some specific details and recommendations found in the REFERENCE.\n- **Factual Consistency**: The CANDIDATE is fully consistent with the SOURCE report and does not contradict the REFERENCE.\n- **Hallucination**: The CANDIDATE does not invent any content that is not supported by the SOURCE.\n- **Alignment**: The CANDIDATE could be used by an OT with minor edits to include the missing specific details and recommendations.\n\n### JSON Output\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

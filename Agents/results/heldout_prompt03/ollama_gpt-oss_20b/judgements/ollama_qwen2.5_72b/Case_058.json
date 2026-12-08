@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including the patient context, key vision issues, functional impacts, and vision-informed OT considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention the patient's reduced confidence on steps, which is a key point in the REFERENCE.\n   - The CANDIDATE does not specifically address the need to reassess community mobility after the new spectacles are in use, which is mentioned in the REFERENCE.\n   - The CANDIDATE does not mention the need to check if the patient can distinguish distance spectacles from over-the-counter readers.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, and visual findings.\n   - The CANDIDATE accurately notes the patient's reduced confidence using public transport and the need for updated spectacles.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content. It accurately reflects the information from the SOURCE and REFERENCE.\n\nOverall, the CANDIDATE is a strong summary but could benefit from minor edits to include the missing points.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers many of the important points from the REFERENCE, including the patient's context, key vision issues, and functional impacts. However, there are some gaps and minor inaccuracies:\n\n1. **Gaps in Coverage:**\n   - The CANDIDATE does not mention the variability of symptoms with stress and prolonged work.\n   - It does not specifically address the interaction between central visual distortion, reduced contrast, and visual-cognitive distraction (e.g., phone use while walking).\n   - The CANDIDATE lacks specific recommendations for assessing screen-based work during different periods of the day.\n   - It does not mention the need to assess whether kerb detection remains difficult when the patient is visually attentive.\n\n2. **Factual Consistency:**\n   - The CANDIDATE accurately reflects the patient's age, diagnosis, driving status, and recent stumble.\n   - It correctly mentions the reduced central clarity and recent stumble as part of the referral context.\n\n3. **Hallucination:**\n   - The CANDIDATE does not invent any significant content. It stays within the bounds of the SOURCE and REFERENCE, making reasonable inferences where necessary.\n\nGiven these points, the CANDIDATE can be used by an OT with minor edits to address the gaps in coverage.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

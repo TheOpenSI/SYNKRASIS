@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including the key vision issues, functional impacts, and OT considerations. However, there are a few gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not explicitly mention that the patient has stopped driving when diplopia began in primary gaze.\n   - It does not detail the specific functional impact on near tasks in the normal reading position being single.\n   - It does not mention the need to explore whether the patient's avoidance of shopping alone is a temporary safety strategy, loss of confidence, or lack of an accessible alternative navigation method.\n   - It does not specifically address the need to assess safe strategies for tasks involving high shelves and to avoid compensatory neck positions that aggravate cervical limitation.\n   - It does not mention the need to assess the useful single-vision area by gaze position and reinforce that ophthalmology is managing optical and medical treatment.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE report. It correctly mentions the patient's age, diagnosis, history, findings, and management plan.\n   - It correctly states that the patient has stopped driving due to diplopia.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content. It does not introduce any facts, findings, circumstances, or recommendations that are not supported by the SOURCE.\n\nDespite these minor gaps, the CANDIDATE is comprehensive and could be used by an OT with minor edits to address the missing details.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

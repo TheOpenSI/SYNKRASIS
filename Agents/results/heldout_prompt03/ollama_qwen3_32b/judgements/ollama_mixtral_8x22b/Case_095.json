@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": " The candidate summary covers most of the important content in the reference and is consistent with the source report. However, there are a few gaps: the candidate does not mention the potential need for specialist mobility training, and it does not explicitly state that the patient has stopped driving due to diplopia. The candidate also hallucinates some content, such as the potential use of magnification apps or high-contrast signage aids for overhead tasks and the need for consistent correction during tasks requiring gaze shifts. These are not mentioned in the source report or the reference. Overall, the candidate could be used by an OT as a replacement for the reference, but with some minor edits needed.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

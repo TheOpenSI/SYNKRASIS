@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " The CANDIDATE covers most of the important content in the REFERENCE, including key vision issues, functional impacts, environmental considerations, and OT considerations. However, it does not explicitly mention falls risk level, which is present in the REFERENCE. The CANDIDATE is factually consistent with the SOURCE report and does not invent any new content. It is generally aligned with the REFERENCE and could be used by an OT as a replacement, but may need minor edits to include the falls risk level.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

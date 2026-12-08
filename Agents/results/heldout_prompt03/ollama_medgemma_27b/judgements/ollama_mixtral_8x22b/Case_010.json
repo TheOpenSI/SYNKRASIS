@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning:\n\nThe CANDIDATE text is comprehensive, covering most of the important content from the REFERENCE. The key vision issues, functional impacts, environmental considerations, falls risk, and OT considerations are all well-addressed. The CANDIDATE also aligns with the SOURCE report, accurately reflecting the patient's age, diagnosis, history, findings, and management plan. However, the CANDIDATE does not mention the patient's COPD or hypertension, and there is no hallucination as all information provided is supported by the SOURCE.\n\n{\"coverage\": 5, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

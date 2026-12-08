@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations present in the REFERENCE. The CANDIDATE accurately reflects the patient's age, diagnosis, history, and findings from the SOURCE report. The CANDIDATE also does not invent any content that is not supported by the SOURCE report. However, the CANDIDATE does not explicitly mention falls risk in the coverage section, which is a crucial aspect of the case.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

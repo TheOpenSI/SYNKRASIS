@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, there are some minor gaps, such as not explicitly mentioning the patient's reduced stereopsis and its potential impact on fine alignment or pouring tasks. Additionally, the CANDIDATE incorrectly classifies the patient's falls risk level as \"Moderate\" whereas the REFERENCE and SOURCE indicate it as \"Low\" due to intact peripheral fields and no reported falls or near-misses. The CANDIDATE also introduces some minor invented content, such as suggesting the use of \"high-contrast tape on edges of counters or steps\" without clear support from the SOURCE or REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

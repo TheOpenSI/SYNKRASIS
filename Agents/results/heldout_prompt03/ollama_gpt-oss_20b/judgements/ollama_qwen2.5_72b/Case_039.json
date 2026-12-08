@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, and environmental considerations. However, it lacks some specific details and recommendations found in the REFERENCE, such as the need to assess high-frequency locations for central object identification and the potential impact on social participation. The CANDIDATE also does not explicitly mention the need to review the current support arrangements for medication and finances to ensure they are reliable and preserve autonomy. Additionally, the CANDIDATE does not mention the need to consider text-to-speech or voice-controlled functions for tasks where central vision is insufficient.\n\nThe CANDIDATE is factually consistent with the SOURCE and does not introduce any hallucinations. It accurately reflects the patient's age, diagnosis, history, and management plan. However, it could be slightly more detailed in some areas to fully align with the REFERENCE.\n\nHere is the evaluation:\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " The CANDIDATE covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M / referral / support considerations. However, it does not explicitly mention falls risk level, which is present in the REFERENCE. The CANDIDATE is factually consistent with the SOURCE, but there are some minor inconsistencies, such as mentioning \"difficulty in identifying objects or text at close range\" which is not directly supported by the SOURCE. The CANDIDATE does not invent anything major, but it does make some cautious inferences that are not directly supported by the SOURCE, such as suggesting the use of text-to-speech devices and tactile identification methods.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

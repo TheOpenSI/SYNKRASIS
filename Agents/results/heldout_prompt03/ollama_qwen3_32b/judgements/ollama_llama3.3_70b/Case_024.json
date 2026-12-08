@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"binocular misalignment (4 XP near)\" as a key vision issue, which is not highlighted in the REFERENCE or SOURCE. Additionally, the CANDIDATE suggests using a long-cane on the left side for obstacle detection, which is not mentioned in the REFERENCE or SOURCE. The CANDIDATE also classifies the falls risk level as \"Moderate\", whereas the REFERENCE classifies it as \"High\". Despite these minor inconsistencies, the CANDIDATE provides a comprehensive overview of the case and covers most of the important content.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

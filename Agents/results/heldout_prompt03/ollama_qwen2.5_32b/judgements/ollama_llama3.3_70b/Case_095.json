@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the key vision issues and functional impacts mentioned in the REFERENCE, including the effects of vertical diplopia on mobility, shopping, and wayfinding. However, it introduces some minor inconsistencies and invented content, such as the emphasis on \"Lighting and Contrast\" as a separate section, which, while relevant, is not a primary concern in the SOURCE or REFERENCE. Additionally, the CANDIDATE mentions \"tactile or auditory labels\" as a potential strategy, which, although reasonable, is not directly supported by the SOURCE or REFERENCE. The CANDIDATE also expands on the idea of \"Non-visual Mobility Strategies\" and \"Assistive Technology / Non-visual Strategies\" without explicit support from the SOURCE or REFERENCE, which could be seen as minor hallucinations.\n\nThe coverage of important content is good, with the CANDIDATE addressing key points such as the patient's difficulty with overhead signs, judging surroundings, and the impact of restricted neck movement. The factual consistency is generally high, with the CANDIDATE accurately reflecting the patient's age, diagnosis, and care setting. However, the minor inconsistencies and invented content prevent the CANDIDATE from achieving perfect factual consistency and hallucination scores.\n\nOverall, the CANDIDATE could be used by an OT as a replacement for the REFERENCE with minor edits needed to address the minor inconsistencies and remove invented content.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

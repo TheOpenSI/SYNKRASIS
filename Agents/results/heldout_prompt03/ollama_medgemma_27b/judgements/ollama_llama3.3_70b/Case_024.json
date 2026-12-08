@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"Pseudophakia\" as a key vision issue, which is not highlighted in the REFERENCE, and implies it may affect visual perception and depth perception, which is not supported by the SOURCE. Additionally, the CANDIDATE suggests using a \"ruler\" as a reading adaptation, which is not mentioned in the REFERENCE. The falls risk level is also classified as \"Moderate\" in the CANDIDATE, whereas the REFERENCE classifies it as \"High\". Despite these minor discrepancies, the CANDIDATE generally aligns with the REFERENCE and SOURCE, but may require some minor edits to ensure consistency.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

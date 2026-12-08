@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 3,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE does not mention the specific task-level functional impacts related to reading, handling hot liquids, and community mobility as detailed in the REFERENCE.\n   - The CANDIDATE does not explicitly mention the need to assess symptom frequency and recovery during outdoor walking and kerb approach.\n   - The CANDIDATE does not mention the need to defer tasks during clusters of spasms or the consideration of temporary assistance or meal-service options.\n\n2. **Factual Consistency**:\n   - The CANDIDATE correctly states the patient's age, diagnosis, history, and management plan.\n   - The CANDIDATE accurately reflects the patient's driving status and the need for specialist assessment.\n   - The CANDIDATE correctly mentions the near-miss at a pedestrian kerb.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content. The information provided is consistent with the SOURCE and REFERENCE.\n\n4. **Alignment**:\n   - While the CANDIDATE covers most of the important content, it lacks some specific details that are crucial for an OT to fully understand and address the patient's needs. Therefore, it would require some minor edits to be fully aligned with the REFERENCE.\n\n{\"coverage\": 3, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

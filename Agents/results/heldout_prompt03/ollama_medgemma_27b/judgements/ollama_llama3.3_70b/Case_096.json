@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor gaps and inventions. For example, the CANDIDATE mentions \"energy conservation techniques\" which is not explicitly mentioned in the SOURCE or REFERENCE. Additionally, the CANDIDATE's falls risk level assessment is rated as \"Moderate\" whereas the REFERENCE rates it as \"High\". The CANDIDATE also provides more detailed suggestions for task adaptations and environmental modifications, which may be considered invented content. Despite these minor issues, the CANDIDATE generally aligns with the REFERENCE and SOURCE, and could be used by an OT as a replacement with minor edits.\n\n{\"coverage\": 5, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

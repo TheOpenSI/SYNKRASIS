@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, and environmental considerations. However, it introduces some minor invented content and omits a few details.\n\n### Reasoning:\n- **Coverage**: The CANDIDATE covers most of the key vision issues, functional impacts, and environmental considerations. It mentions the patient's difficulty in crowded environments, low furniture hazards, and the impact on shopping. However, it does not mention the specific driving status or the planned binocular visual-field assessment, which are important for OT.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it introduces a minor inconsistency by mentioning \"medication management\" without any documented issues in the SOURCE.\n- **Hallucination**: The CANDIDATE introduces some minor invented content, such as \"medication management\" and \"household management\" without specific issues mentioned in the SOURCE. It also adds \"leisure\" activities without supporting evidence.\n\n### JSON Output:\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}\n```"
+}

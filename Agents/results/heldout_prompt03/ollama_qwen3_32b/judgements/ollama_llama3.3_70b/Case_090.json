@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, it introduces some minor invented content, such as specific suggestions for task lighting, adaptive tools, and caregiver education, which are not directly supported by the SOURCE report. The CANDIDATE also expands on some points, like the potential for social isolation and the need for leisure activity planning, which, while reasonable inferences, are not explicitly mentioned in the REFERENCE or SOURCE.\n\nThe CANDIDATE is largely factually consistent with the SOURCE report, capturing the essential details of the patient's condition, history, and management plan. There are no major inconsistencies, but some minor details, such as the emphasis on specific lighting adjustments or the suggestion of using a long cane, are not directly referenced in the SOURCE.\n\nGiven the minor invented content and the generally thorough coverage of important points, the CANDIDATE could be used by an OT as a replacement for the REFERENCE with some minor edits to ensure accuracy and relevance.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some minor details, such as the specific mention of \"Van Herick grade 2 OU\" in the SOURCE, are not included in the CANDIDATE. The CANDIDATE also does not explicitly mention the patient's history of high-dose oral prednisone, which may be relevant to her cataract development. In terms of factual consistency, the CANDIDATE generally agrees with the SOURCE report, but there are no major inconsistencies. The CANDIDATE does not invent any major content, but some statements, such as the recommendation for \"indirect lighting for polished surfaces,\" may be considered minor inventions as they are not explicitly supported by the SOURCE.\n\n{\"coverage\": 5, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

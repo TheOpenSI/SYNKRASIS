@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, there are a few gaps and some minor inconsistencies:\n\n1. **Coverage**:\n   - The CANDIDATE mentions the patient's use of progressive spectacles and the impact of fatigue, but it does not explicitly state the planned temporary prism management and ophthalmology/orthoptic assessment.\n   - The CANDIDATE does not mention the need to assess whether the patient can identify symptom onset and modify activities when diplopia occurs.\n   - The CANDIDATE does not explicitly discuss the need to explore whether symptom-related avoidance is limiting community activities beyond what is necessary for safety.\n\n2. **Factual Consistency**:\n   - The CANDIDATE is generally consistent with the SOURCE report, but it does not mention the patient's near alignment being stable, which is a key point in the REFERENCE.\n   - The CANDIDATE does not explicitly state that the patient has no previous strabismus surgery, no ptosis, and no other neurological symptoms, which are important for a complete clinical picture.\n\n3. **Hallucination**:\n   - The CANDIDATE does not invent any significant content. It stays within the bounds of the SOURCE and REFERENCE reports.\n\nDespite these minor gaps and omissions, the CANDIDATE provides a comprehensive and clinically relevant summary that could be used by an OT with minor edits.\n\n```json\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}\n```"
+}

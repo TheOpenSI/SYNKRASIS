@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content present in the REFERENCE and the SOURCE. It mentions the key vision issues, such as central scotoma, reduced contrast sensitivity, and binocular misalignment. It also discusses the functional impacts on mobility, ADLs/IADLs, and environmental interaction. The CANDIDATE does not invent anything but rather cautiously infers functional impacts based on the documented findings. However, it misses some aspects of the REFERENCE, such as the potential impact on social participation and the need to account for hearing impairment when selecting auditory compensation.\n\nOutput:\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

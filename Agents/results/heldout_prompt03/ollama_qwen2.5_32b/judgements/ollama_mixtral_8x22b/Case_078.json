@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " The CANDIDATE covers most of the important content from the REFERENCE, including key vision issues, functional impacts, environmental considerations, and falls risk. However, it does not explicitly mention the driving status and the need for alternative transport. The CANDIDATE is factually consistent with the SOURCE, but it does not mention the driving cessation advice given by optometry. There is no hallucination in the CANDIDATE, as all information is supported by the SOURCE or reasonable functional inferences. Overall, the CANDIDATE could be used by an OT with minor edits needed to include the driving cessation advice and alternative transport considerations.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

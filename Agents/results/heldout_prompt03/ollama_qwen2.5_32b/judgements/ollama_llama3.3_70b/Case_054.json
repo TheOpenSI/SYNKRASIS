@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, it introduces some new content not present in the SOURCE or REFERENCE, such as specific suggestions for lighting and contrast adjustments, high-contrast labels, and task-specific lighting needs. While these suggestions may be reasonable, they are not directly supported by the SOURCE report and could be considered invented content. Additionally, the CANDIDATE summary does not explicitly mention the need for a neuro-visual and work assessment or the importance of reviewing spreadsheet display and zoom settings, which are key points in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

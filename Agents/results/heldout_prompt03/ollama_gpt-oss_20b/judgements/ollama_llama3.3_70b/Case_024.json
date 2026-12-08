@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and specific recommendations from the REFERENCE are not present in the CANDIDATE, such as the exact assessment of visual search during mobility, transfers, self-care, reading, and bedside-item location. The CANDIDATE also introduces some minor, reasonable inferences (e.g., using a dressing stick or repositioning clothing to the right side) that are not explicitly mentioned in the REFERENCE or SOURCE but are consistent with the overall clinical picture. There are no major inconsistencies or hallucinations in the CANDIDATE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

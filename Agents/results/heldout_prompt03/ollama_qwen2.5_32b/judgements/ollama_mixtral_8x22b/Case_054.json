@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues and functional impacts mentioned in the REFERENCE, but it lacks specificity and detail in some areas. For instance, it does not mention the need to assess visual search across rows and columns, cursor location, multi-monitor layout, and the effect of fatigue on omission errors during work tasks. Additionally, the CANDIDATE introduces some new areas of consideration not mentioned in the REFERENCE, such as self-care tasks, meal preparation, and cooking tasks. These are not directly related to the case and may be considered hallucinations. However, the CANDIDATE does not invent any major or misleading information.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

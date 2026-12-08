@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning:\n\nThe CANDIDATE text accurately covers key vision issues, functional impacts, environmental considerations, and falls risk. It is consistent with the SOURCE report and does not invent any content. However, it does not explicitly address the referral context, driving status, and management plan as the REFERENCE does. It also does not mention the binocular alignment, stereo, and color vision findings from the SOURCE. The CANDIDATE text does not contain any hallucinations.\n\nThe CANDIDATE text could be used by an OT as a replacement for the REFERENCE, but some minor edits would be needed to include the missing information from the SOURCE and REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

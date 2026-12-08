@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, there are some minor gaps and inventions. For example, the CANDIDATE mentions \"Low-light mobility\" and \"Stairs and kerbs\" as specific mobility concerns, which are not explicitly mentioned in the REFERENCE or SOURCE. Additionally, the CANDIDATE suggests \"human-guide training\" for the patient's spouse, which is not mentioned in the REFERENCE or SOURCE. Despite these minor inventions, the CANDIDATE generally aligns with the REFERENCE and SOURCE, and the invented content is not misleading or major.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

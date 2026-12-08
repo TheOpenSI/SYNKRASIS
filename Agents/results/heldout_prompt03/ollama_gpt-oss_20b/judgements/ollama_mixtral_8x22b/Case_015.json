@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, falls risk, and OT considerations. However, it does not explicitly mention the absence of measurable stereopsis in the \"Key Vision Issues\" section, which is a crucial point in the REFERENCE. It also introduces some minor invented content, such as the potential use of larger-print labels or tactile markers on household items, which is not mentioned in the SOURCE or REFERENCE. Overall, the CANDIDATE is factually consistent with the SOURCE and does not contradict the REFERENCE, but it could benefit from more explicit mention of the absence of measurable stereopsis.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

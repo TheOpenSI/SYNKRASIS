@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 4,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers a fair amount of the important content from the REFERENCE, including the key vision issues, functional impacts, environmental considerations, and falls risk. However, it does not fully address the O&M / referral / support considerations, and it includes some minor invented content. The CANDIDATE is consistent with the SOURCE report in terms of age, diagnosis, history, findings, driving status, and supports, but it does not mention the management plan or the need for prompt medical investigation. The CANDIDATE invents some content related to medication management, reading tasks, and household management, which are not directly supported by the SOURCE report, but could be considered cautious functional inferences.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 4, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 4,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, some minor details and nuances from the REFERENCE are not fully captured or are slightly rephrased in the CANDIDATE. For instance, the CANDIDATE does not explicitly mention the interaction between central visual distortion, reduced contrast, and visual-cognitive distraction as a factor in the patient's stumble, as highlighted in the REFERENCE. Additionally, the CANDIDATE introduces some minor, non-essential details not present in the REFERENCE, such as the suggestion of audio-alert systems for medication reminders, which, while not harmful, is not a direct inference from the SOURCE report. The CANDIDATE remains largely factually consistent with the SOURCE and does not introduce significant invented content, making it a reliable summary for OT purposes.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 4, \"aligned\": \"yes\"}"
+}

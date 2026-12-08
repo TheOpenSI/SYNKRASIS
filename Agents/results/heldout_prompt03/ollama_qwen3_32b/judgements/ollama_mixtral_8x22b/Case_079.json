@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": " The candidate summary covers most of the important content from the reference and the source. It accurately reflects the patient's age, diagnosis, and history. However, it introduces some minor inconsistencies and invents content not supported by the source. The candidate mentions a 4 PD exophoria at near, which is not mentioned in the source. It also suggests that hearing aids may alter sensory integration for spatial orientation, which is not supported by the source. The candidate rates the falls risk as moderate, while the reference rates it as high. Despite these inconsistencies, the candidate's summary could be used by an OT as a replacement for the reference, with minor edits needed.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

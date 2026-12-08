@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and is consistent with the SOURCE. It accurately describes the patient's context, key vision issues, functional impact, and OT considerations. However, there are a few minor differences and omissions. The CANDIDATE does not mention the variability in visual function depending on gaze direction and symptom timing as explicitly as the REFERENCE. It also does not discuss the potential for fine stereopsis and depth judgement to become unreliable while diplopia is present. The CANDIDATE does not mention the need for specialist mobility assessment if diplopia continues to cause near-missteps, and it does not discuss the need for caution when encouraging compensatory neck positions. The CANDIDATE rates the falls risk as high, while the REFERENCE rates it as moderate. The CANDIDATE does not hallucinate any content, but it does not cover all the specific details mentioned in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

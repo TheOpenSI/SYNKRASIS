@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary demonstrates a good understanding of the patient's vision issues and their functional impact, particularly in terms of mobility and falls risk. However, there are some discrepancies and omissions compared to the REFERENCE summary. For instance, the CANDIDATE incorrectly states that the glaucoma is worse in the right eye, whereas the SOURCE and REFERENCE indicate it is worse in the left eye. Additionally, the CANDIDATE does not fully explore the implications of reduced contrast sensitivity or the specific challenges of gardening as an activity, which are discussed in the REFERENCE. The CANDIDATE also invents some content, such as mentioning glare sensitivity due to pseudophakia and mild nuclear sclerosis, which is not supported by the SOURCE. The falls risk level is also underrated as \"moderate\" in the CANDIDATE, whereas the REFERENCE and the clinical impression from the SOURCE suggest a higher risk due to the combination of visual field loss and peripheral neuropathy.\n\n{\"coverage\": 4, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

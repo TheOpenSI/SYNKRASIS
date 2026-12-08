@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 3,
+  "factual_consistency": 3,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, and environmental considerations. However, it misses some specific details and recommendations that the REFERENCE includes, such as the need to assess specific meal-preparation stages involving heat, boiling liquids, and sharp tools. The CANDIDATE also does not mention the importance of planning tasks around symptom variation or the need to document triggers, frequency, and duration of episodes. Additionally, the CANDIDATE incorrectly classifies the falls risk level as moderate instead of high, which is a significant discrepancy.\n\nThe CANDIDATE is generally consistent with the SOURCE report, but it does not capture the full functional impact and specific recommendations as thoroughly as the REFERENCE. There are no major hallucinations, but the falls risk level is a notable error.\n\n{\"coverage\": 3, \"factual_consistency\": 3, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

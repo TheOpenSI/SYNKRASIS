@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and the SOURCE. It accurately mentions the patient's age, diagnosis, history, and functional impacts. The CANDIDATE also correctly identifies key vision issues, such as advanced glaucoma, peripheral neuropathy, and reduced contrast sensitivity. The functional impacts of these issues are well-described, including mobility and falls, ADLs/IADLs, and environmental interaction. The CANDIDATE also aligns with the REFERENCE in terms of falls risk level and key OT considerations. However, the CANDIDATE does not mention the patient's driving status, which is present in the SOURCE and REFERENCE. Additionally, the CANDIDATE does not invent any new information.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

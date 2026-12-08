@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the key vision issues, functional impacts, and OT considerations mentioned in the REFERENCE. It accurately reflects the SOURCE report, with no major inconsistencies or hallucinations. However, it does not explicitly mention the absence of measurable stereopsis in the \"Key Vision Issues\" section, although this is implied by the \"absence of depth perception.\" The CANDIDATE also provides additional details on specific tasks and strategies, such as medication management, that are not explicitly mentioned in the REFERENCE but are reasonable inferences based on the SOURCE report.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- The CANDIDATE does not mention the specific visual acuity findings (e.g., distance and near VA, contrast sensitivity) or the specific ocular health findings (e.g., meibomian gland dysfunction, tear break-up time). These are important for understanding the clinical context.\n- The CANDIDATE does not explicitly mention the need to compare mobility during symptomatic and less symptomatic periods, which is a key point in the REFERENCE.\n- The CANDIDATE does not mention the specific recommendation to limit bifocal use on stairs if it adds to uncertainty, which is an important safety consideration.\n- The CANDIDATE does not provide as detailed guidance on the specific tasks to assess for hand impairment, such as opening, positioning, and squeezing eye-drop containers.\n\nHowever, the CANDIDATE does not introduce any major factual inconsistencies and does not invent any content that is not supported by the SOURCE. The overall content is aligned with the clinical and functional needs described in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

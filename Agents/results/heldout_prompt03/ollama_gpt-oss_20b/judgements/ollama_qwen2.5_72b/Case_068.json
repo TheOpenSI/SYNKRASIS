@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, including key vision issues, functional impacts, environmental considerations, and falls risk. However, there are a few gaps and minor inconsistencies:\n\n1. **Gaps in Content**:\n   - The CANDIDATE does not explicitly mention the variability of symptoms with stress and prolonged work, which is important for understanding the patient's functional performance.\n   - The CANDIDATE does not mention the need for monocular automated visual field testing and binocular Esterman assessment, which are part of the management plan in the SOURCE.\n\n2. **Minor Inconsistencies**:\n   - The CANDIDATE states \"mild exophoria at near\" without specifying the exact measurement (4 XP near), which is present in the SOURCE.\n   - The CANDIDATE mentions \"reduced central acuity OD (6/24 habitual, 6/12-2 best-corrected)\" but does not mention the OU (both eyes) best-corrected acuity (6/9), which is important for understanding overall visual function.\n\n3. **Invented Content**:\n   - The CANDIDATE does not invent any significant content. The recommendations and functional impacts are well-aligned with the SOURCE and REFERENCE.\n\nDespite these minor issues, the CANDIDATE is comprehensive and could be used by an OT with at most minor edits.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

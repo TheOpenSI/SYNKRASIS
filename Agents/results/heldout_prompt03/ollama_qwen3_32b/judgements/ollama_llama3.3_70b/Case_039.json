@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M/referral/support considerations. However, some details, such as the specific mention of osteoporosis increasing the potential consequence of a fall, are not explicitly mentioned in the CANDIDATE. Additionally, the CANDIDATE introduces some minor invented content, such as the suggestion of using \"full-spectrum task lighting\" without clear support from the SOURCE. The CANDIDATE also mentions \"binocular dissociation at near\" as a potential contributor to fall risk, which is not clearly supported by the SOURCE. Despite these minor issues, the CANDIDATE provides a comprehensive and clinically relevant summary of the case.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"yes\"}"
+}

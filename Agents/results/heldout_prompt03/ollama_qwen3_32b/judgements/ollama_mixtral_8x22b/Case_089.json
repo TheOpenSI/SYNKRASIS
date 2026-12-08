@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " The CANDIDATE summary covers most of the important content in the REFERENCE, including key vision issues, task-level functional impacts, environmental considerations, and O&M considerations. However, it does not explicitly mention falls risk level, and some content is not as detailed or specific as in the REFERENCE. The CANDIDATE is factually consistent with the SOURCE report and does not contradict the REFERENCE, although it does not mention the driving status. There is no invented content in the CANDIDATE, as all recommendations are based on documented vision findings and contextual factors. However, the CANDIDATE could benefit from more specific and detailed recommendations, as in the REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 5, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

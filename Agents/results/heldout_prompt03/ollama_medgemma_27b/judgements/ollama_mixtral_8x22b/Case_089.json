@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 5,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning: The CANDIDATE summary covers most of the clinically and functionally important content from the REFERENCE and aligns with the SOURCE. It accurately describes the patient's vision issues, functional impacts, and environmental considerations. However, the CANDIDATE does not explicitly mention some specific functional impacts, such as the impact of field constriction on ADLs/IADLs, and does not include detailed O&M considerations or support and emergency planning. The CANDIDATE also introduces some cautiously worded functional inferences that are not directly supported by the SOURCE, such as the impact of binocular vision issues on falls risk.\n\n{\n  \"coverage\": 4,\n  \"factual_consistency\": 5,\n  \"hallucination\": 5,\n  \"aligned\": \"no\"\n}"
+}

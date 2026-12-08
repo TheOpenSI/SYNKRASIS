@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 5,
+  "factual_consistency": 3,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"meal preparation if kitchen surfaces are reflective\" as a potential challenge, which is not mentioned in the SOURCE or REFERENCE. Additionally, the CANDIDATE suggests \"text-to-speech or audio-labeling systems\" as a potential assistive technology, which is not mentioned in the SOURCE or REFERENCE. The CANDIDATE also incorrectly classifies the falls risk level as \"High\" instead of \"Moderate\" as stated in the REFERENCE.\n\nDespite these minor issues, the CANDIDATE provides a comprehensive overview of the case and covers most of the important content from the REFERENCE. The CANDIDATE could be used by an OT as a replacement for the REFERENCE with minor edits to correct the inconsistencies and invented content.\n\n{\"coverage\": 5, \"factual_consistency\": 3, \"hallucination\": 3, \"aligned\": \"no\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:qwen2.5:72b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "yes",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE and SOURCE, but there are some gaps and minor inconsistencies:\n\n- **Coverage**: The CANDIDATE covers key vision issues, functional impacts, and OT considerations, but it lacks specific details about the superior-temporal loss and its impact, and the need for task-specific work analysis and reasonable workplace adjustments. The CANDIDATE also does not mention the need to avoid scripted scanning routines unless individually taught and validated.\n- **Factual Consistency**: The CANDIDATE is generally consistent with the SOURCE, but it does not mention the patient's part-time work status and reduced confidence in busy environments as explicitly as the REFERENCE. The CANDIDATE also does not mention the patient's use of single-vision distance spectacles and readers.\n- **Hallucination**: The CANDIDATE does not invent any significant content that is not supported by the SOURCE. The mention of \"medication management\" and \"reading labels\" in ADLs/IADLs is a reasonable inference but not explicitly mentioned in the SOURCE.\n\nOverall, the CANDIDATE is a useful summary but could be improved with some minor edits to include the missing details and ensure full consistency with the SOURCE and REFERENCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"yes\"}"
+}

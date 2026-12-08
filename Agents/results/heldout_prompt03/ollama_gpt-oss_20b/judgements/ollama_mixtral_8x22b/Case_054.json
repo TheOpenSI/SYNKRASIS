@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:mixtral:8x22b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 5,
+  "aligned": "no",
+  "raw_response": " Reasoning:\n\nThe CANDIDATE covers most of the important content from the REFERENCE but misses some key elements. The CANDIDATE accurately describes the patient's context, key vision issues, and functional impacts, but does not address some specific considerations like assessing visual search in realistic work tasks, reviewing spreadsheet display and zoom, assessing performance at different fatigue levels, and considering task pacing. The CANDIDATE also does not mention the need for individually tailored scanning and mobility strategies or the importance of multidisciplinary communication.\n\nThe CANDIDATE is factually consistent with the SOURCE report, accurately reflecting the patient's diagnosis, history, and visual function findings. However, the CANDIDATE does not mention the patient's mild post-treatment fatigue, which is noted in the SOURCE report and REFERENCE.\n\nThe CANDIDATE does not invent anything that is not supported by the SOURCE or REFERENCE. However, the CANDIDATE does not fully align with the REFERENCE, as it misses some important considerations and recommendations for OT assessment and intervention.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 5, \"aligned\": \"no\"}"
+}

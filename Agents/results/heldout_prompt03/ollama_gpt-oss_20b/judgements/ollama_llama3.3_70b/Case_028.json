@@ -1,0 +1,9 @@
+{
+  "judge": "ollama:llama3.3:70b",
+  "valid": true,
+  "coverage": 4,
+  "factual_consistency": 4,
+  "hallucination": 3,
+  "aligned": "no",
+  "raw_response": "The CANDIDATE summary covers most of the important content from the REFERENCE, including key vision issues, functional impacts, and vision-informed OT considerations. However, there are some minor inconsistencies and invented content. For example, the CANDIDATE mentions \"tactile step-edge markers\" and \"audio cues\" as potential assistive technologies, which are not mentioned in the REFERENCE or SOURCE. Additionally, the CANDIDATE classifies the falls risk level as \"High\", whereas the REFERENCE classifies it as \"Moderate\". The CANDIDATE also mentions \"pouring aid\" and \"performing the task with one hand free to observe the surface\" as adaptive techniques, which are not explicitly mentioned in the REFERENCE or SOURCE.\n\n{\"coverage\": 4, \"factual_consistency\": 4, \"hallucination\": 3, \"aligned\": \"no\"}"
+}
