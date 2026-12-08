@@ -23,8 +23,9 @@ JUDGES = ["ollama:qwen2.5:72b", "ollama:llama3.3:70b", "ollama:mixtral:8x22b"]
 PROMPT_VERSION = "0_3_graph"
 
 # Knowledge graph built from the 70 development cases (Agents/graph/run_graph.py), None = no context
-GRAPH_PATH = "Agents/data/graph/graph_qwen2.5_72b.json"
-RUN_NAME = "heldout_prompt03graph"
+# GRAPH_PATH = "Agents/data/graph/graph_qwen2.5_72b.json"
+GRAPH_PATH = None
+RUN_NAME = "heldout_prompt03"
 
 
 def held_out_ids():
